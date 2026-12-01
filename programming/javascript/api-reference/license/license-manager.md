@@ -83,7 +83,7 @@ static setDeviceFriendlyName(name: string): void;
 `name`: A string representing the device which is easier to recognize than its UUID.
 
 > [!NOTE]
-> Start with Dynamsoft Capture Vision Bundle v3.6.2000 & Dynamsoft Barcode Reader Bundle v11.6.2000, The maximum length of the name string is 64 characters, allowed characters are letters (a-z, A-Z), digits (0-9), hyphen (-), underscore (_), and period (.), and must start and end with a letter or digit.
+> Starting with Dynamsoft Capture Vision Bundle v3.6.2000 and Dynamsoft Barcode Reader Bundle v11.6.2000, the maximum length of the name string is 64 characters; allowed characters are letters (a–z, A–Z), digits (0–9), hyphen (-), underscore (_), and period (.), and the string must start and end with a letter or digit.
 
 **Return Value**
 
