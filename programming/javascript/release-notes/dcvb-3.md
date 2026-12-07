@@ -9,6 +9,17 @@ noTitleIndex: true
 
 # Release Notes - DynamsoftCaptureVisionBundle
 
+## 3.6.6000（12/07/2026）
+
+### New
+
+- Added the `isInverted` boolean property to [`BarcodeResultItem`]({{ site.dbr_js_api }}interfaces/barcode-result-item.html#isinverted) and [`DecodedBarcodeElement`]({{ site.dbr_js_api }}interfaces/decoded-barcode-element.html#isinverted) to indicate whether the barcode image has light bars on a dark background.
+- Added [`setTorchMode()`]({{ site.dce_js_api }}camera-control.html#settorchmode) to set the camera torch mode to `'on'`, `'off'`, or `'auto'`.
+
+### Security
+
+- Updated third-party libraries to incorporate the latest security fixes.
+
 ## 3.6.5000（11/02/2026）
 
 ### Fixed
