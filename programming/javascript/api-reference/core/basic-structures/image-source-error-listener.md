@@ -35,4 +35,4 @@ onErrorReceived(errorCode: EnumErrorCode, errorMessage:string):void;
 
 **See Also**
 
-[EnumErrorCode](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/error-code.html?lang=js)
+[EnumErrorCode](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-error-code.html?lang=js)

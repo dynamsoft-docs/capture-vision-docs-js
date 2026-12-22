@@ -82,7 +82,7 @@ The current buffer overflow protection mode.
 
 **See Also**
 
-[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/buffer-overflow-protection-mode.html?lang=js)
+[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-buffer-overflow-protection-mode.html?lang=js)
 
 ## getColourChannelUsageType
 
@@ -102,7 +102,7 @@ The current usage type for color channels in images.
 
 **See Also**
 
-[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/colour-channel-usage-type.html?lang=js)
+[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-colour-channel-usage-type.html?lang=js)
 
 ## getImage
 
@@ -248,7 +248,7 @@ None.
 
 **See Also**
 
-[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/buffer-overflow-protection-mode.html?lang=js)
+[EnumBufferOverflowProtectionMode](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-buffer-overflow-protection-mode.html?lang=js)
 
 ## setColourChannelUsageType
 
@@ -268,7 +268,7 @@ None.
 
 **See Also**
 
-[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/colour-channel-usage-type.html?lang=js)
+[EnumColourChannelUsageType](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-colour-channel-usage-type.html?lang=js)
 
 ## setMaxImageCount
 

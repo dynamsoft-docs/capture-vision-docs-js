@@ -43,7 +43,7 @@ The type of the intermediate result unit, defined by the enumeration `EnumInterm
 
 **See Also**
 
-[EnumIntermediateResultUnitType](https://www.dynamsoft.com/capture-vision/docs/core/enums/core/intermediate-result-unit-type.html?lang=js)
+[EnumIntermediateResultUnitType](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/core/enum-intermediate-result-unit-type.html?lang=js)
 
 <!-- ## getTransformMatrix
 

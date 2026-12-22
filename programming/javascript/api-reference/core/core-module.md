@@ -79,7 +79,7 @@ The following are the basic interfaces often shared by more than one module:
 * [ImageSourceErrorListener](./basic-structures/image-source-error-listener.md)
 * [ImageTag](./basic-structures/image-tag.md)
 * [OriginalImageResultItem](./basic-structures/original-image-result-item.md)
-* [TextZone](./intermediate-results/text-zone.md)
+* [TextZone](./basic-structures/text-zone.md)
 * [Warning](./basic-structures/warning.md)
 
 <!--* [FileImageTag](./basic-structures/file-image-tag.md)-->
