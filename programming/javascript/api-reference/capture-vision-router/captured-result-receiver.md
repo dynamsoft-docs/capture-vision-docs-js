@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Class CapturedResultReceiver - Dynamsoft CaptureVisionRouter Module JS Edition API Reference v2.0.30
-description: This page introduces the CapturedResultReceiver class in Dynamsoft CaptureVisionRouter Module JS Edition v2.0.30.
+title: Class CapturedResultReceiver - Dynamsoft CaptureVisionRouter Module JS Edition API Reference
+description: This page introduces the CapturedResultReceiver class in Dynamsoft CaptureVisionRouter Module JS Edition.
 keywords: captured result receiver, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
