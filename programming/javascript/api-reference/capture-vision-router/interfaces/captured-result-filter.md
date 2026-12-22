@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Interface CapturedResultFilter - Dynamsoft CaptureVisionRouter Module JS Edition API Reference v2.0.30
-description: This page introduces the CapturedResultFilter interface in Dynamsoft CaptureVisionRouter Module JS Edition v2.0.30.
+title: Interface CapturedResultFilter - Dynamsoft CaptureVisionRouter Module JS Edition API Reference
+description: This page introduces the CapturedResultFilter interface in Dynamsoft CaptureVisionRouter Module JS Edition.
 keywords: captured result receiver, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Interface ImageSourceStateListener - Dynamsoft CaptureVisionRouter Module JS Edition API Reference v2.0.30
-description: This page introduces the ImageSourceStateListener interface in Dynamsoft CaptureVisionRouter Module JS Edition v2.0.30.
+title: Interface ImageSourceStateListener - Dynamsoft CaptureVisionRouter Module JS Edition API Reference
+description: This page introduces the ImageSourceStateListener interface in Dynamsoft CaptureVisionRouter Module JS Edition.
 keywords: capture vision, router, Intermediate-result, api reference, javascript, js
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
