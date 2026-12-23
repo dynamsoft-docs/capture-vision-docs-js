@@ -185,4 +185,4 @@ A promise that resolves with the binary image data.
 
 **Remarks**
 
-Updated default compensation value from0 to 10 in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4.2000.
+Updated default compensation value from 0 to 10 in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4.2000.
