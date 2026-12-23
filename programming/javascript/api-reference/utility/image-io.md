@@ -15,7 +15,7 @@ The `ImageIO` class provides APIs for images reading and saving.
 | Name                                | Description                                                    |
 | ----------------------------------- | -------------------------------------------------------------- |
 | [saveToFile()](#savetofile)         | Saves the specified image in either PNG or JPG format.         |
-| [readFromFile()](#readfromfile)     | Reads an image from a file                                     |
+| [readFromFile()](#readfromfile)     | Reads an image from a `Blob` or URL.                           |
 | [saveToMemory()](#savetomemory)     | Saves an image to memory.                                      |
 | [readFromMemory()](#readfrommemory) | Reads image data from memory using the specified ID.           |
 | [saveToBase64String()](#savetobase64string)         | Saves the specified image to a Base64-encoded string.         |
@@ -45,15 +45,15 @@ A Promise that resolves with the saved File object.
 
 ## readFromFile
 
-This method reads an image from a file. The file format is automatically detected based on the file extension content.
+Reads an image from a `Blob` or URL. The browser decodes the image without requiring a file extension.
 
 ```typescript
-readFromFile(file: Blob | string): Promise<DSImageData>;
+static readFromFile(file: Blob | string): Promise<DSImageData>;
 ```
 
 **Parameters**
 
-`file`: The file to read，as a `Blob` or a `string`.
+`file`: The image to read, as a `Blob` or a URL string.
 
 **Return Value**
 
@@ -61,23 +61,21 @@ A promise that resolves with the loaded image of type `DSImageData`.
 
 ## saveToMemory
 
-This method saves an image to memory. The desired file format is inferred from the 'format' parameter.
-
-> Should the specified file format be omitted or unsupported, the data will default to being exported in PNG format.
+Saves an image to memory. If `fileFormat` is omitted or unsupported, PNG is used.
 
 ```typescript
-saveToMemory(image: Blob, format: Core.EnumImageFileFormat): Promise<number>;
+static saveToMemory(image: Blob, fileFormat?: string): Promise<number>;
 ```
 
 **Parameters**
 
 `image`: A `Blob` representing the image to be saved.
 
-`format`: The desired image format.
+`fileFormat`: The desired image format, as an optional string.
 
 **Return Value**
 
-A Promise that resolves to a memory ID which can later be used to retrieve the image via readFromMemory.
+A promise that resolves with a numeric ID. Pass this ID to [`readFromMemory()`](#readfrommemory) to retrieve the image.
 
 ## readFromMemory
 
