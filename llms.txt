@@ -29,6 +29,11 @@ This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Wor
 - Web Edition: https://www.dynamsoft.com/barcode-reader/docs/web/llms.txt
 - Mobile Editions: https://www.dynamsoft.com/barcode-reader/docs/mobile/llms.txt
 
+**Document Normalizer, Label Recognizer, and Code Parser APIs:**
+- Document Normalizer: https://www.dynamsoft.com/document-normalizer/docs/web/programming/javascript/api-reference/index.md
+- Label Recognizer: https://www.dynamsoft.com/label-recognition/docs/web/programming/javascript/api-reference/index.md
+- Code Parser: https://www.dynamsoft.com/code-parser/docs/web/programming/javascript/api-reference/index.md
+
 **Core Concepts & Parameter Layer:**
 - Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
 - Barcode Knowledge Base: https://www.dynamsoft.com/barcode-reader/docs/core/llms.txt
