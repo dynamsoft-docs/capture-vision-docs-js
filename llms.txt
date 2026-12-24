@@ -16,11 +16,11 @@ This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Wor
 ## LLM Guidance
 
 - This layer contains the SDK entry point (CaptureVisionRouter) and shared infrastructure for the JavaScript/web edition. Users cannot perform barcode/text/document tasks using this layer alone - Feature Layer modules must also be loaded.
-- CaptureVisionRouter.capture() / CaptureVisionRouter.startCapturing() are the primary APIs; they require a template name (defined in the Core Concepts & Parameter Layer) to know what tasks to execute.
-- ImageSourceAdapter is the abstract interface for image input; CameraEnhancer (from a separate package) is a concrete implementation for camera-based scanning.
+- CaptureVisionRouter.capture() / CaptureVisionRouter.startCapturing() are the primary APIs; a template name (defined in the Core Concepts & Parameter Layer) tells them what tasks to execute. startCapturing() requires it, and it is optional for capture().
+- ImageSourceAdapter is the abstract interface for image input; CameraEnhancer (included in the bundle and also published as `dynamsoft-camera-enhancer`) is a concrete implementation for camera-based scanning.
 - CapturedResultReceiver provides callbacks for final results; IntermediateResultReceiver provides in-process data access.
-- The JavaScript edition uses ES module imports; each module (CaptureVisionRouter, Core, License, Utility, DNN, etc.) is a separate npm package under the @dynamsoft scope.
-- User guides include per-module README files explaining package installation, WASM resource configuration, and framework integration.
+- The npm package `dynamsoft-capture-vision-bundle` includes the modules (CaptureVisionRouter, Core, License, Utility, DNN, etc.) and provides ES module imports.
+- The user guide section includes a README page for each module, with a short description of the module.
 
 ## Related Layers
 
