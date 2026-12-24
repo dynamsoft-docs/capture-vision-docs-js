@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Class IdentityProcessor - Dynamsoft Barcode Reader JS Edition API Reference
-description: This page shows the JS edition of the class IdentityProcessor in Dynamsoft Barcode Reader JS Edition.
+title: Class IdentityProcessor - Dynamsoft Identity Utility Module JS Edition API Reference
+description: This page shows the JS edition of the class IdentityProcessor in Dynamsoft Identity Utility Module JS Edition.
 keywords: IdentityProcessor, identity document, portrait zone, api reference, javascript, js
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

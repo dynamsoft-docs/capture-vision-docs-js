@@ -27,7 +27,7 @@ static getVersion(): string;
 
 **Return Value**
 
-a string type representing the version.
+A string type representing the version.
 
 **Code snippet**
 

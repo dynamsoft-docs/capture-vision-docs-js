@@ -2,7 +2,7 @@
 layout: default-layout
 title: EnumModuleName - Dynamsoft Core Enumerations
 description: The enumeration EnumModuleName of Dynamsoft Core describes the name of the sub SDK modules.
-keywords: Section type
+keywords: Module name
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true

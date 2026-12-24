@@ -78,12 +78,12 @@ enum EnumIntermediateResultUnitType {
     IRUT_DESKEWED_IMAGE = 1 << 26,
     /**Detected short lines.*/
     IRUT_SHORT_LINES = 1 << 27,
-    /**grouped lines of text.*/
-    IRUT_TEXT_LINE_GROUPS = 1 << 28,
+    /**Raw text lines.*/
+    IRUT_RAW_TEXT_LINES = 1 << 28,
     /** Detected logic lines. */
     IRUT_LOGIC_LINES = 1 << 29,
     /** Enhanced images. */
-    IRUT_ENHANCED_IMAGE = 1LL << 30,
+    IRUT_ENHANCED_IMAGE = 1 << 30,
     /** A mask to select all types of intermediate results. */
     IRUT_ALL = 0xFFFFFFFFFFFFFFFF
 }

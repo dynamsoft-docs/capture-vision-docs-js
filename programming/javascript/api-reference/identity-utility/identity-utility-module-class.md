@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Class IdentityUtilityModule - Dynamsoft Barcode Reader JS Edition API Reference
-description: This page introduces the IdentityUtilityModule class in Dynamsoft Barcode Reader JS Edition.
+title: Class IdentityUtilityModule - Dynamsoft Identity Utility Module JS Edition API Reference
+description: This page introduces the IdentityUtilityModule class in Dynamsoft Identity Utility Module JS Edition.
 keywords: IdentityUtilityModule, api reference, javascript, js
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

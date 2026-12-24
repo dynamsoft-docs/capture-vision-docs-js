@@ -51,7 +51,7 @@ Using DCV in JavaScript involves:
 2. Defining and binding an image source and a result receiver to the instance.
 3. Specifying a template which defines how to process images.
 
-Apparently, the use of DCV varies with the choice of template. Dynamsoft provides popular preset templates and will add more over time. To understand, adjust, or define your own template, read about [CaptureVisionTemplate](https://www.dynamsoft.com/capture-vision/docs/core/parameters/file/index.html).
+Naturally, the use of DCV varies with the choice of template. Dynamsoft provides popular preset templates and will add more over time. To understand, adjust, or define your own template, read about [CaptureVisionTemplate](https://www.dynamsoft.com/capture-vision/docs/core/parameters/file/index.html).
 
 ## Assumptions
 

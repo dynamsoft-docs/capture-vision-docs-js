@@ -13,23 +13,21 @@ breadcrumbText: JS CapturedResultFilter Interface
 
 # CapturedResultFilter
 
-The `CapturedResultReceiver` class is designed as a standardized way for retrieving captured results in the Dynamsoft Capture Vision architecture. It adopts an event-driven approach, with events dedicated to various result types, such as the original image, decoded barcodes, recognized text lines, processed documents, and parsed results, etc.
-
-```typescript
-class CapturedResultReceiver {
-    onCapturedResultReceived?(result: CapturedResult): void;
-    onOriginalImageResultReceived?(result: OriginalImageResultItem): void;
-    onDecodedBarcodesReceived?(result: DecodedBarcodesResult): void;
-    onRecognizedTextLinesReceived?(result: RecognizedTextLinesResult):void;
-    onProcessedDocumentResultReceived?(result: ProcessedDocumentResult): void;
-    onParsedResultsReceived?(result: ParsedResult): void;
-} 
-```
-
 The `CapturedResultFilter` interface defines the standard way to get processing results. It contains several callback functions for different types of results, including original image, decoded barcodes, recognized text lines, processed documents, and parsed results.
 
+```typescript
+interface CapturedResultFilter {
+    onOriginalImageResultReceived?: (result: OriginalImageResultItem) => void;
+    onDecodedBarcodesReceived?: (result: DecodedBarcodesResult) => void;
+    onRecognizedTextLinesReceived?: (result: RecognizedTextLinesResult) => void;
+    onProcessedDocumentResultReceived?: (result: ProcessedDocumentResult) => void;
+    onParsedResultsReceived?: (result: ParsedResult) => void;
+    getFilteredResultItemTypes(): number;
+}
+```
 
-## OnOriginalImageResultReceived
+
+## onOriginalImageResultReceived
 
 Callback function for original image results. It will be called once for each original image result.
 
@@ -41,7 +39,7 @@ onOriginalImageResultReceived(result: Core.OriginalImageResultItem): void;
 
 `result`: The original image result.
 
-## OnDecodedBarcodesReceived
+## onDecodedBarcodesReceived
 
 Callback function for decoded barcodes results. It will be called once for each decoded barcodes result.
 
@@ -53,7 +51,7 @@ onDecodedBarcodesReceived(result: DBR.DecodedBarcodesResult): void;
 
 `result`: The decoded barcodes result.
 
-## OnRecognizedTextLinesReceived
+## onRecognizedTextLinesReceived
 
 Callback function for recognized text lines results. It will be called once for each recognized text lines result.
 
@@ -67,7 +65,7 @@ onRecognizedTextLinesReceived(result: DLR.RecognizedTextLinesResult): void;
 
 ## onProcessedDocumentResultReceived
 
-Callback function for processed document results. It will be called once for each processed documents result.
+Callback function for processed document results. It will be called once for each processed document result.
 
 ```typescript
 onProcessedDocumentResultReceived(result: DDN.ProcessedDocumentResult): void;
@@ -75,9 +73,9 @@ onProcessedDocumentResultReceived(result: DDN.ProcessedDocumentResult): void;
 
 **Parameters**
 
-`result`: The processed documents result.
+`result`: The processed document result.
 
-## OnParsedResultsReceived
+## onParsedResultsReceived
 
 Callback function for parsed results. It will be called once for each parsed result.
 

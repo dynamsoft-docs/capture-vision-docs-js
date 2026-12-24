@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Readme - Dynamsoft Camera Enhancer Module
-description: The Dynamsoft Camera Enhancer module is a collection of Dynamsoft products and their dependent resources. 
+description: The Dynamsoft Camera Enhancer module controls the camera, transforming it into an image source for the Dynamsoft Capture Vision architecture.
 keywords: camera, camera control, camera enhancer, javascript camera sdk, javascript, web, typescript
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

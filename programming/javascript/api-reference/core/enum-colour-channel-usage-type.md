@@ -2,7 +2,7 @@
 layout: default-layout
 title: ColourChannelUsageType - Dynamsoft Core Enumerations
 description: The enumeration ColourChannelUsageType of Dynamsoft Core describes how the color channel is used in the image.
-keywords: Corner type
+keywords: Color channel usage type
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
