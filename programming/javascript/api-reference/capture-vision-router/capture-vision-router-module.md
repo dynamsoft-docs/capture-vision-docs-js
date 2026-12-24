@@ -76,7 +76,7 @@ The `CaptureVisionRouter` class defines how a user interacts with image-processi
 | Name                                                                                    | Description                                                                                |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | [maxImageSideLength](./auxiliary.md#maximagesidelength)                        | Limits the maximum pixel value of the longest side of an image during the processing workflow.       |
-| [appendModelBuffer()](./auxiliary.md#appendmodelbuffer)                        | Loads a specific data file containing recognition information.       |
+| `static` [appendDLModelBuffer()](./auxiliary.md#appenddlmodelbuffer)          | Loads a specific data file containing recognition information.       |
 | [onDataLoadProgressChanged()](./auxiliary.md#ondataloadprogresschanged)                        | An event that fires during the loading of a recognition data file (.data). |
 | [onCaptureError()](./auxiliary.md#oncaptureerror)                        | An event that fires when an error occurs from the start of the capturing process. |
 
@@ -125,7 +125,7 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 | [onRecognizedTextLinesReceived()](./intermediate-result-receiver.md#onrecognizedtextlinesreceived)                                 | Event triggered when recognized text lines are received.                    |
 | [onDetectedQuadsReceived()](./intermediate-result-receiver.md#ondetectedquadsreceived)                                             | Event triggered when detected quads are received.                           |
 | [onColourImageUnitReceived()](./intermediate-result-receiver.md#oncolourimageunitreceived)                                         | Event triggered when a colour image unit is received.                       |
-| [onScaledDownColourImageUnitReceived()](./intermediate-result-receiver.md#onscaleddowncolourimageunitreceived)                     | Event triggered when a scaled-down colour image unit is received.           |
+| [onScaledColourImageUnitReceived()](./intermediate-result-receiver.md#onscaledcolourimageunitreceived)                             | Event triggered when a scaled colour image unit is received.                |
 | [onGrayscaleImageUnitReceived()](./intermediate-result-receiver.md#ongrayscaleimageunitreceived)                                   | Event triggered when a grayscale image unit is received.                    |
 | [onTransformedGrayscaleImageUnitReceived()](./intermediate-result-receiver.md#ontransformedgrayscaleimageunitreceived)             | Event triggered when a transformed grayscale image unit is received.        |
 | [onEnhancedGrayscaleImageUnitReceived()](./intermediate-result-receiver.md#onenhancedgrayscaleimageunitreceived)                   | Event triggered when an enhanced grayscale image unit is received.          |
@@ -141,7 +141,7 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 | [onCornersUnitReceived()](./intermediate-result-receiver.md#oncornersunitreceived)                                                 | Event triggered when a corners unit is received.                            |
 | [onCandidateQuadEdgesUnitReceived()](./intermediate-result-receiver.md#oncandidatequadedgesunitreceived)                           | Event triggered when a candidate quad edges unit is detected.              |
 | [onCandidateBarcodeZonesUnitReceived()](./intermediate-result-receiver.md#oncandidatebarcodezonesunitreceived)                     | Event triggered when a candidate barcode zones unit is detected.           |
-| [onScaledUpBarcodeImageUnitReceived()](./intermediate-result-receiver.md#onscaledupbarcodeimageunitreceived)                       | Event triggered when a scaled-up barcode image unit is received.            |
+| [onScaledBarcodeImageUnitReceived()](./intermediate-result-receiver.md#onscaledbarcodeimageunitreceived)                       | Event triggered when a scaled-up barcode image unit is received.            |
 | [onDeformationResistedBarcodeImageUnitReceived()](./intermediate-result-receiver.md#ondeformationresistedbarcodeimageunitreceived) | Event triggered when a deformation-resisted barcode image unit is received. |
 | [onComplementedBarcodeImageUnitReceived()](./intermediate-result-receiver.md#oncomplementedbarcodeimageunitreceived)               | Event triggered when a complemented barcode image unit is received.         |
 

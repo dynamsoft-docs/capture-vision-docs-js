@@ -122,7 +122,7 @@ await router.removeAllResultReceivers();
 
 **See also**
 
-[CapturedResultReceiver](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/captured-result-receiver.html)
+[IntermediateResultReceiver](../capture-vision-router/intermediate-result-receiver.md)
 
 **Remarks**
 

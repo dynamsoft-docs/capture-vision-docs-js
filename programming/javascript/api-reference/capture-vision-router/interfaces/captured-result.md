@@ -37,11 +37,11 @@ An array of [CapturedResultItem]({{ site.dcvb_js_api }}core/basic-structures/cap
 
 ## barcodeResultItems
 
-An array of [BarcodeResultItem]({{ site.dbr_js_api }}interfaces/barcode-result-item.html) objects representing the decoded barcode result items.
+A [DecodedBarcodesResult]({{ site.dbr_js_api }}interfaces/decoded-barcodes-result.html) object representing the decoded barcodes.
 
 ## textLineResultItems
 
-An array of [TextLineResultItem]({{ site.dlr_js_api }}interfaces/textline-result-item.html) objects representing the recognized text line result items.
+A [RecognizedTextLinesResult]({{ site.dlr_js_api }}interfaces/recognized-textlines-result.html) object representing the recognized text lines.
 
 ## processedDocumentResult
 
@@ -49,4 +49,4 @@ A [ProcessedDocumentResult]({{ site.ddn_js_api }}interfaces/processed-document-r
 
 ## parsedResultItems
 
-An array of [ParsedResultItem]({{ site.dcp_js_api }}interfaces/parsed-result-item.html) objects representing the parsed result items.
+A [ParsedResult]({{ site.dcp_js_api }}interfaces/parsed-result.html) object representing the parsed results.

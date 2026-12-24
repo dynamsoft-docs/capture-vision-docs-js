@@ -13,7 +13,7 @@ noTitleIndex: true
 The `MultiFrameResultCrossFilter` class offers a set of API functions designed for managing and filtering results from multiple image frames, typically used in consecutive frames of a streaming video.
 
 > [!NOTE]
-> After setting parameters using any of the APIs below, you must call [`addResultFilter()`](../capture-vision-router/settings.md#addresultfilter) for the changes to take effect.
+> After setting parameters using any of the APIs below, you must call [`addResultFilter()`](../capture-vision-router/multiple-image-processing.md#addresultfilter) for the changes to take effect.
 
 | Name                                                                    | Description                                                                                  |
 | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |

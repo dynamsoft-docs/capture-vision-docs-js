@@ -133,7 +133,7 @@ breadcrumbText: API Reference
 * [CameraEnhancerModule]({{ site.dce_js_api }}cameraenhancermodule.html)
 * [DrawingItem]({{ site.dce_js_api }}drawingitem.html)
 * [DrawingLayer]({{ site.dce_js_api }}drawinglayer.html)
-* [DrawingStyleManager]({{ site.dce_js_api }}drawinglayer.html)
+* [DrawingStyleManager]({{ site.dce_js_api }}drawingstylemanager.html)
 * [Feedback]({{ site.dce_js_api }}feedback.html)
 
 ### Interfaces
@@ -254,7 +254,7 @@ breadcrumbText: API Reference
 * [ImageDrawer]({{ site.dcvb_js_api }}utility/image-drawer.html)
 * [ImageIO]({{ site.dcvb_js_api }}utility/image-io.html)
 * [ImageProcessor]({{ site.dcvb_js_api }}utility/image-processor.html)
-* [MultiFrameResultCrossFilter]({{ site.dcvb_js_api }}utility//multi-frame-result-cross-filter.html)
+* [MultiFrameResultCrossFilter]({{ site.dcvb_js_api }}utility/multi-frame-result-cross-filter.html)
 
 ### Enums
 

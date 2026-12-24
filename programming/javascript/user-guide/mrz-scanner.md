@@ -29,7 +29,7 @@ This guide walks you through the process of creating a simple MRZ scanner soluti
     - [Set up the solution](#set-up-the-solution)
       - [Specify the license](#specify-the-license)
       - [Load resources in advance](#load-resources-in-advance)
-      - [Create an CaptureVisionRouter instance and initialize the settings](#create-an-capturevisionrouter-instance-and-initialize-the-settings)
+      - [Create a CaptureVisionRouter instance and initialize the settings](#create-a-capturevisionrouter-instance-and-initialize-the-settings)
       - [Use the camera as the image source](#use-the-camera-as-the-image-source)
     - [Complete the Solution](#complete-the-solution)
       - [Start recognition and coordinate image-processing tasks](#start-recognition-and-coordinate-image-processing-tasks)
