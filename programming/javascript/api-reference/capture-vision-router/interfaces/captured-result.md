@@ -45,7 +45,7 @@ An array of [TextLineResultItem]({{ site.dlr_js_api }}interfaces/textline-result
 
 ## processedDocumentResult
 
-An array of [ProcessedDocumentResultItem]({{ site.ddn_js_api }}interfaces/processed-document-result.html) objects representing the processed document result related items.
+A [ProcessedDocumentResult]({{ site.ddn_js_api }}interfaces/processed-document-result.html) object that holds the detected quadrilaterals, the deskewed images, and the enhanced images in `detectedQuadResultItems`, `deskewedImageResultItems`, and `enhancedImageResultItems`.
 
 ## parsedResultItems
 
