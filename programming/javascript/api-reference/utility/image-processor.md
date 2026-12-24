@@ -2,7 +2,7 @@
 layout: default-layout
 title: class ImageProcessor - Dynamsoft Utility Module JS Edition API Reference
 description: This page shows the JS edition of the class ImageProcessor in Dynamsoft Utility Module.
-keywords: image manager, JS
+keywords: image processor, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
@@ -33,7 +33,7 @@ static cropImage(image: Blob | DSImageData, roi: DSRect): Promise<DSImageData>;
 
 **Parameters**
 
-`image`: The image to be saved, of type `Blob`.
+`image`: The image to be cropped, of type `Blob` or `DSImageData`.
 
 `roi`: The rectangle to be cropped.
 
@@ -46,20 +46,20 @@ A promise that resolves with the cropped image data.
 Crops and deskews an image using a quadrilateral.
 
 ```typescript
-static cropAndDeskewImage(image: Blob | DSImageData, roi: Quadrilateral, dstWidth: number = 0, dstHeight: number = 0, padding: number = 0): Promise<DSImageData>;
+static cropAndDeskewImage(image: Blob | DSImageData, roi: Quadrilateral, dstWidth?: number, dstHeight?: number, padding?: number): Promise<DSImageData>;
 ```
 
 **Parameters**
 
-`image`: The image to be saved, of type `Blob`.
+`image`: The image to be cropped and deskewed, of type `Blob` or `DSImageData`.
 
 `roi`: The quadrilateral defining the region of interest to be cropped and deskewed.
 
-`dstWidth`: The desired width of the output image. If set to 0, the width and height will be automatically calculated.
+`dstWidth`: The desired width of the output image. If set to 0 (default), the width and height are automatically calculated.
 
-`dstHeight`: The desired height of the output image. If set to 0, the width and height will be automatically calculated.
+`dstHeight`: The desired height of the output image. If set to 0 (default), the width and height are automatically calculated.
 
-`padding`: Extra padding pixels applied to expand the boundaries of the extracted region.
+`padding`: Extra padding pixels applied to expand the boundaries of the extracted region. Defaults to 0.
 
 **Return Value**
 

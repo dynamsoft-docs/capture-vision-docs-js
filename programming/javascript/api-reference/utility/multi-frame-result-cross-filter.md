@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: Interface MultiFrameResultCrossFilter - Dynamsoft Utility Module JS Edition API Reference
+title: Class MultiFrameResultCrossFilter - Dynamsoft Utility Module JS Edition API Reference
 description: This page shows the JS edition of the class MultiFrameResultCrossFilter in Dynamsoft Utility Module.
-keywords: image manager, JS
+keywords: multi frame result cross filter, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
@@ -41,14 +41,14 @@ Enables or disables the latest overlapping of specific result item types.
 > Please note that this feature is currently only available for barcode reading.
 
 ```typescript
-enableLatestOverlapping(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled: boolean): void;
+enableLatestOverlapping(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled?: boolean): void;
 ```
 
 **Parameters**
 
 `resultItemTypes`: Specifies the result item types.
 
-`enabled`: Boolean to toggle the latest overlapping on or off.
+`enabled`: Boolean to toggle the latest overlapping on or off. Defaults to `true`. Enabling it disables deduplication for the same types.
 
 **Return Value**
 
@@ -83,14 +83,14 @@ Boolean indicating the status of the latest overlapping for the specified type.
 Enables or disables the verification of specific result item types.
 
 ```typescript
-enableResultCrossVerification(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled: boolean): void;
+enableResultCrossVerification(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled?: boolean): void;
 ```
 
 **Parameters**
 
 `resultItemTypes`: Specifies the result item types.
 
-`enabled`: Boolean to toggle verification on or off.
+`enabled`: Boolean to toggle verification on or off. Defaults to `true`.
 
 **Return Value**
 
@@ -188,14 +188,14 @@ Added in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4
 Enables or disables the deduplication process for specific result item types.
 
 ```typescript
-enableResultDeduplication(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled: boolean): void;
+enableResultDeduplication(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled?: boolean): void;
 ```
 
 **Parameters**
 
 `resultItemTypes`: Specifies the result item types.
 
-`enabled`: Boolean to toggle deduplication on or off.
+`enabled`: Boolean to toggle deduplication on or off. Defaults to `true`. Enabling it disables the latest overlapping for the same types.
 
 **Return Value**
 
@@ -237,7 +237,7 @@ setDuplicateForgetTime(resultItemTypes: Core.EnumCapturedResultItemType | "barco
 
 `resultItemTypes`: Specifies the result item types.
 
-`time`: Time in milliseconds during which duplicates are disregarded. The maximum time allowed is 10,000 milliseconds or 10 seconds.
+`time`: Time in milliseconds during which duplicates are disregarded. The maximum is 180,000 milliseconds (3 minutes). A larger value is reduced to the maximum, and a negative value is treated as 0.
 
 **Return Value**
 

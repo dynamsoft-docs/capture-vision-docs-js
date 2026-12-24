@@ -2,7 +2,7 @@
 layout: default-layout
 title: class ImageIO - Dynamsoft Utility Module JS Edition API Reference
 description: This page shows the JS edition of the class ImageIO in Dynamsoft Utility Module.
-keywords: image manager, JS
+keywords: image IO, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
@@ -98,7 +98,7 @@ A Promise that resolves to the `DSImageData` object.
 This method saves an image to a Base64-encoded string. The desired file format is inferred from the 'format' parameter. Should the specified file format be omitted or unsupported, the data will default to being exported in PNG format.
 
 ```typescript
-static saveToBase64String(image: Blob | DSImageData, fileFormat: string): Promise<string>;
+static saveToBase64String(image: Blob | DSImageData, fileFormat?: string): Promise<string>;
 ```
 
 **Parameters**

@@ -79,7 +79,7 @@ Returns an object that contains settings for the specified `CaptureVisionTemplat
 **Syntax**
 
 ```typescript
-outputSettings(templateName: string, includeDefaultValues?: boolean): Promise<string>;
+outputSettings(templateName: string, includeDefaultValues?: boolean): Promise<any>;
 ```
 
 **Parameters**
