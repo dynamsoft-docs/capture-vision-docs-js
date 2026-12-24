@@ -25,6 +25,7 @@ This class defines common functionality in the Core module.
 | `static` [getVersion()](./core-module-class.md#getversion)                 | Returns the version of the Core module.                                                           |
 | `static` [isModuleLoaded()](./core-module-class.md#ismoduleloaded)         | Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.                          |
 | `static` [loadWasm()](./core-module-class.md#loadwasm)                     | Initiates the loading process for the .wasm file(s).                                            |
+| `static` [onWasmLoadProgressChanged()](./core-module-class.md#onwasmloadprogresschanged) | An event that fires during the loading of a WebAssembly module (.wasm).           |
 
 ## ImageSourceAdapter Class
 
@@ -76,6 +77,7 @@ The following are the basic interfaces often shared by more than one module:
 * [CapturedResultItem](./basic-structures/captured-result-item.md)
 * [DSFile](./basic-structures/ds-file.md)
 * [DSImageData](./basic-structures/ds-image-data.md)
+* [ErrorInfo](./basic-structures/error-info.md)
 * [ImageSourceErrorListener](./basic-structures/image-source-error-listener.md)
 * [ImageTag](./basic-structures/image-tag.md)
 * [OriginalImageResultItem](./basic-structures/original-image-result-item.md)
@@ -87,6 +89,7 @@ The following are the basic interfaces often shared by more than one module:
 
 ### Intermediate Results
 
+* [AuxiliaryRegionElement](./intermediate-results/auxiliary-region-element.md)
 * [BinaryImageUnit](./intermediate-results/binary-image-unit.md)
 * [ColourImageUnit](./intermediate-results/colour-image-unit.md)
 * [ContoursUnit](./intermediate-results/contours-unit.md)
@@ -101,6 +104,7 @@ The following are the basic interfaces often shared by more than one module:
 * [PredetectedRegionsUnit](./intermediate-results/predetected-regions-unit.md)
 * [RegionObjectElement](./intermediate-results/region-object-element.md)
 * [ScaledColourImageUnit](./intermediate-results/scaled-colour-image-unit.md)
+* [ShortLinesUnit]({{ site.ddn_js_api }}interfaces/short-lines-unit.html)
 * [TextRemovedBinaryImageUnit](./intermediate-results/text-removed-binary-image-unit.md)
 * [TextureDetectionResultUnit](./intermediate-results/texture-detection-result-unit.md)
 * [TextureRemovedBinaryImageUnit](./intermediate-results/texture-removed-binary-image-unit.md)
@@ -124,6 +128,7 @@ The following are the basic enumerations often shared by more than one module:
 * [EnumImagePixelFormat](./enum-image-pixel-format.md)
 * [EnumImageTagType](./enum-image-tag-type.md)
 * [EnumIntermediateResultUnitType](./enum-intermediate-result-unit-type.md)
+* [EnumMeasureUnit](./enum-measure-unit.md)
 * [EnumModuleName](./enum-module-name.md)
 * [EnumRegionObjectElementType](./enum-region-object-element-type.md)
 * [EnumSectionType](./enum-section-type.md)
