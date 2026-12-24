@@ -89,6 +89,8 @@ breadcrumbText: API Reference
 * [RecognizedTextLinesUnit]({{ site.dlr_js_api }}interfaces/recognized-textlines-unit.html)
 * [TextLineResultItem]({{ site.dlr_js_api }}interfaces/textline-result-item.html)
 * [RecognizedTextLinesResult]({{ site.dlr_js_api }}interfaces/recognized-textlines-result.html)
+* [RawTextLine]({{ site.dlr_js_api }}interfaces/raw-text-line.html)
+* [RawTextLinesUnit]({{ site.dlr_js_api }}interfaces/raw-textlines-unit.html)
 
 ### Enums
 
@@ -189,6 +191,7 @@ breadcrumbText: API Reference
 * [DSRect]({{ site.dcvb_js_api }}core/basic-structures/ds-rect.html)
 * [Edge]({{ site.dcvb_js_api }}core/basic-structures/edge.html)
 * [ErrorInfo]({{ site.dcvb_js_api }}core/basic-structures/error-info.html)
+* [FileImageTag]({{ site.dcvb_js_api }}core/basic-structures/file-image-tag.html)
 * [LineSegment]({{ site.dcvb_js_api }}core/basic-structures/line-segment.html)
 * [Point]({{ site.dcvb_js_api }}core/basic-structures/point.html)
 * [Polygon]({{ site.dcvb_js_api }}core/basic-structures/polygon.html)
@@ -200,9 +203,11 @@ breadcrumbText: API Reference
 * [ImageSourceErrorListener]({{ site.dcvb_js_api }}core/basic-structures/image-source-error-listener.html)
 * [ImageTag]({{ site.dcvb_js_api }}core/basic-structures/image-tag.html)
 * [OriginalImageResultItem]({{ site.dcvb_js_api }}core/basic-structures/original-image-result-item.html)
+* [PDFReadingParameter]({{ site.dcvb_js_api }}core/basic-structures/pdf-reading-parameter.html)
 * [TextZone]({{ site.dcvb_js_api }}core/basic-structures/text-zone.html)
 * [Warning]({{ site.dcvb_js_api }}core/basic-structures/warning.html)
 * [BinaryImageUnit]({{ site.dcvb_js_api }}core/intermediate-results/binary-image-unit.html)
+* [AuxiliaryRegionElement]({{ site.dcvb_js_api }}core/intermediate-results/auxiliary-region-element.html)
 * [ColourImageUnit]({{ site.dcvb_js_api }}core/intermediate-results/colour-image-unit.html)
 * [ContoursUnit]({{ site.dcvb_js_api }}core/intermediate-results/contours-unit.html)
 * [EnhancedGrayscaleImageUnit]({{ site.dcvb_js_api }}core/intermediate-results/enhanced-grayscale-image-unit.html)
@@ -229,15 +234,19 @@ breadcrumbText: API Reference
 * [EnumCapturedResultItemType]({{ site.dcvb_js_api }}core/enum-captured-result-item-type.html?lang=js)
 * [EnumColourChannelUsageType]({{ site.dcvb_js_api }}core/enum-colour-channel-usage-type.html?lang=js)
 * [EnumCornerType]({{ site.dcvb_js_api }}core/enum-corner-type.html?lang=js)
+* [EnumCrossVerificationStatus]({{ site.dcvb_js_api }}core/enum-cross-verification-status.html?lang=js)
 * [EnumErrorCode]({{ site.dcvb_js_api }}core/enum-error-code.html?lang=js)
 * [EnumGrayscaleEnhancementMode]({{ site.dcvb_js_api }}core/enum-grayscale-enhancement-mode.html?lang=js)
 * [EnumGrayscaleTransformationMode]({{ site.dcvb_js_api }}core/enum-grayscale-transformation-mode.html?lang=js)
+* [EnumImageFileFormat]({{ site.dcvb_js_api }}core/enum-image-file-format.html?lang=js)
 * [EnumImagePixelFormat]({{ site.dcvb_js_api }}core/enum-image-pixel-format.html?lang=js)
 * [EnumImageTagType]({{ site.dcvb_js_api }}core/enum-image-tag-type.html?lang=js)
 * [EnumIntermediateResultUnitType]({{ site.dcvb_js_api }}core/enum-intermediate-result-unit-type.html?lang=js)
+* [EnumMeasureUnit]({{ site.dcvb_js_api }}core/enum-measure-unit.html?lang=js)
 * [EnumModuleName]({{ site.dcvb_js_api }}core/enum-module-name.html?lang=js)
 * [EnumRegionObjectElementType]({{ site.dcvb_js_api }}core/enum-region-object-element-type.html?lang=js)
 * [EnumSectionType]({{ site.dcvb_js_api }}core/enum-section-type.html?lang=js)
+* [EnumWasmType]({{ site.dcvb_js_api }}core/enum-wasm-type.html?lang=js)
 
 ## [DynamsoftLicense]({{ site.dcvb_js_api }}license/license-module.html)
 
@@ -255,7 +264,24 @@ breadcrumbText: API Reference
 * [ImageIO]({{ site.dcvb_js_api }}utility/image-io.html)
 * [ImageProcessor]({{ site.dcvb_js_api }}utility/image-processor.html)
 * [MultiFrameResultCrossFilter]({{ site.dcvb_js_api }}utility/multi-frame-result-cross-filter.html)
+* [LayoutAnalyzer]({{ site.dcvb_js_api }}utility/layout-analyzer.html)
+
+### Interfaces
+
+* [LayoutAnalysisParameter]({{ site.dcvb_js_api }}utility/layout-analysis-parameter.html)
+* [LayoutAnalysisResult]({{ site.dcvb_js_api }}utility/layout-analysis-result.html)
+* [LayoutAxis]({{ site.dcvb_js_api }}utility/layout-axis.html)
+* [LayoutElement]({{ site.dcvb_js_api }}utility/layout-element.html)
 
 ### Enums
 
 * [EnumFilterType]({{ site.dcvb_js_api }}utility/enum-filter-type.html?lang=js)
+* [EnumLayoutElementSource]({{ site.dcvb_js_api }}utility/enum-layout-element-source.html?lang=js)
+* [EnumLayoutPattern]({{ site.dcvb_js_api }}utility/enum-layout-pattern.html?lang=js)
+
+## [DynamsoftIdentityUtility]({{ site.dcvb_js_api }}identity-utility/identity-utility-module-class.html)
+
+### Classes
+
+* [IdentityUtilityModule]({{ site.dcvb_js_api }}identity-utility/identity-utility-module-class.html)
+* [IdentityProcessor]({{ site.dcvb_js_api }}identity-utility/identity-processor.html)
