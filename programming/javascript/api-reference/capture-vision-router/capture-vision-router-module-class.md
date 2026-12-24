@@ -7,7 +7,6 @@ needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
 ---
-<!-- v2.0.30 -- Updated on 12/19/2023-->
 
 # CaptureVisionRouterModule Class
 
