@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # Release Notes - DynamsoftCaptureVisionBundle
 
-## 3.6.6000（12/07/2026）
+## 3.6.6000 (12/07/2026)
 
 ### New
 
@@ -20,7 +20,7 @@ noTitleIndex: true
 
 - Updated third-party libraries to incorporate the latest security fixes.
 
-## 3.6.5000（11/02/2026）
+## 3.6.5000 (11/02/2026)
 
 ### Fixed
 
@@ -34,14 +34,14 @@ noTitleIndex: true
 
 - Updated third-party libraries to incorporate the latest security fixes.
 
-## 3.6.3200（09/07/2026）
+## 3.6.3200 (09/07/2026)
 
 ### Fixed
 
 - Fixed an issue where automatic trial license application would fail in certain scenarios.
 - Fixed known browser compatibility issues with specific iOS versions.
 
-## 3.6.3000（08/25/2026）
+## 3.6.3000 (08/25/2026)
 
 ### Improved
 
@@ -52,7 +52,7 @@ noTitleIndex: true
 - Fixed hangs and crashes that could occur with certain input images and templates.
 - Fixed a crash in code parsing when the input string contained empty fields.
 
-## 3.6.2100（08/18/2026）
+## 3.6.2100 (08/18/2026)
 
 ### Fixed
 
@@ -105,7 +105,7 @@ noTitleIndex: true
 
 - [`MaxParallelTasks`]({{ site.dcvb_parameters }}capture-vision-template/max-parallel-tasks.html) now controls the total number of Work-level threads in the CVR thread pool. For DBR tasks, each Localization Work and Decoding Work occupies one thread slot. DLR and DDN tasks continue to occupy one thread per task.
 
-- [`set_device_friendly_name()`]({{ site.dcvb_js_api }}license/license-manager.html#set_device_friendly_name) now enforces parameter constraints: maximum 64 characters, allowed characters are letters (a-z, A-Z), digits (0-9), hyphen (-), underscore (_), and period (.), and must start and end with a letter or digit. Returns [`EC_PARAMETER_VALUE_INVALID`]({{ site.dcvb_js_api }}core/enum-error-code.html) if constraints are not met.
+- [`setDeviceFriendlyName()`]({{ site.dcvb_js_api }}license/license-manager.html#setdevicefriendlyname) now enforces parameter constraints: maximum 64 characters, allowed characters are letters (a-z, A-Z), digits (0-9), hyphen (-), underscore (_), and period (.), and must start and end with a letter or digit. Returns [`EC_PARAMETER_VALUE_INVALID`]({{ site.dcvb_js_api }}core/enum-error-code.html) if constraints are not met.
 
 ### Fixed
 
@@ -142,7 +142,7 @@ Updated third-party libraries to incorporate the latest security fixes.
 
 #### ECI (Extended Channel Interpretation) Support
 
-- **ECI Information Return** – Adds support for retrieving Extended Channel Interpretation (ECI) data from barcodes. The new [`ECISegment`]({{ site.dbr_js_api }}eci-segment.html) interface, along with the `eciSegments` property in the [`BarcodeResultItem`]({{ site.dbr_js_api }}barcode-result-item.html#ecisegments) and [`DecodedBarcodeElement`]({{ site.dbr_js_api }}decoded-barcode-element.html#ecisegments) interfaces, enables access to character encoding information embedded in barcodes.
+- **ECI Information Return** – Adds support for retrieving Extended Channel Interpretation (ECI) data from barcodes. The new [`ECISegment`]({{ site.dbr_js_api }}interfaces/eci-segment.html) interface, along with the `eciSegments` property in the [`BarcodeResultItem`]({{ site.dbr_js_api }}interfaces/barcode-result-item.html#ecisegments) and [`DecodedBarcodeElement`]({{ site.dbr_js_api }}interfaces/decoded-barcode-element.html#ecisegments) interfaces, enables access to character encoding information embedded in barcodes.
 
 - **ECI-Based Text Interpretation** – Adds support for interpreting ECI segments during barcode decoding, improving compatibility with international character sets.
 
@@ -174,7 +174,7 @@ Updated third-party libraries to incorporate the latest security fixes.
 
 - Added `ROET_AUXILIARY_REGION` to [`RegionObjectElementType`]({{ site.dcvb_js_api }}core/enum-region-object-element-type.html) enumeration for the new `AuxiliaryRegionElement` class.
 
-- Added auxiliary region element to `LocalizedTextLinesUnit` interface: [`auxiliaryRegionElements()`]({{ site.dlr_js_api }}localized-text-lines-unit.html#auxiliaryregionelements).
+- Added auxiliary region element to `LocalizedTextLinesUnit` interface: [`auxiliaryRegionElements()`]({{ site.dlr_js_api }}interfaces/localized-textlines-unit.html#auxiliaryregionelements).
 
 ### Changed
 
@@ -285,14 +285,14 @@ This release focuses on practical performance gains for production environments 
 - Deprecated the `DeblurModelNameArray` argument in the `DeblurModes` parameter. Use `ModelNameArray` instead.  
 - Deprecated the `appendModelBuffer()` method in the `CaptureVisionRouter` class. Use `appendDLModelBuffer()` instead.  
 
-## 3.0.6001(08/28/2025)
+## 3.0.6001 (08/28/2025)
 
 ### Fixed
 
 - Rebuilt the WASM file to resolve a performance degradation issue.
 - Added back missing type definitions for `documentSettings` and `labelSettings`.
 
-## 3.0.6000(08/14/2025)
+## 3.0.6000 (08/14/2025)
 
 ### New
 
@@ -313,13 +313,13 @@ This release focuses on practical performance gains for production environments 
 
 - Fixed various minor bugs and improved overall stability.
 
-## 3.0.3001(06/09/2025)
+## 3.0.3001 (06/09/2025)
 
 ### Fixed
 
 - Fixed an issue where the results from the last unprocessed frame were still rendered on the page after calling the `captureVisionRouter.stopCapturing()` method.
 
-## 3.0.3000(06/05/2025)
+## 3.0.3000 (06/05/2025)
 
 ### [Highlights](https://www.dynamsoft.com/release-highlights/?product=dcv3.0)
 
