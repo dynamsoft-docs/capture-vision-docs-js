@@ -70,7 +70,7 @@ router.startCapturing("NAME-OF-TEMPLATE-TO-USE");
 
 **See Also**
 
-[Structure of a Parameter Template File](https://www.dynamsoft.com/capture-vision/docs/core/parameters/file/index.html#structure-of-a-parameter-template-file)
+[Structure of a Parameter Template File](https://www.dynamsoft.com/capture-vision/docs/core/parameters/file/index.html#organization-of-a-parameter-template-file)
 
 ## outputSettings
 
