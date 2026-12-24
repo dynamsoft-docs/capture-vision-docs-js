@@ -18,6 +18,7 @@ The CoreModule class defines common functionality in the Core module.
 | `static` [engineResourcePaths](#engineresourcepaths)                   | Configures the paths where the .wasm files and other necessary resources for modules are located. |
 | `static` [wasmLoadOptions](#wasmloadoptions)                           | Configures the type of WebAssembly (.wasm) files to load.                                         |
 | `static` [getVersion()](#getversion)                                   | Returns the version of the Core module.                                                           |
+| `static` [getModuleVersion()](#getmoduleversion)                       | Returns the versions of the loaded modules.                                                       |
 | `static` [isModuleLoaded()](#ismoduleloaded)                           | Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.                          |
 | `static` [loadWasm()](#loadwasm)                                       | Initiates the loading process for the .wasm file(s).                                            |
 | `static` [onWasmLoadProgressChanged()](#onwasmloadprogresschanged)     | An event that fires during the loading of a WebAssembly module (.wasm).                           |
@@ -115,6 +116,14 @@ static engineResourcePaths: {
      * Specifies the resource path for the dynamsoft-identity-utility module.
      */
     "identityutility"?: string;
+    /**
+     * Specifies the resource path for the dynamsoft-document-viewer module.
+     */
+    "ddv"?: string;
+    /**
+     * Specifies the resource path for Dynamic Web TWAIN (the `dwt` package).
+     */
+    "dwt"?: string;
         /** 
     * Specifies the resource path for the dynamsoft-capture-vision-data module.
     */
@@ -129,6 +138,8 @@ static engineResourcePaths: {
     "dbrBundle"?: string;
 };
 ```
+
+Each module path other than `dwt` also accepts a `PathInfo` object, `{ version: string; path: string }`. The `dwt` path accepts a string or a `DwtInfo` object, `{ resourcesPath?: string; serviceInstallerLocation?: string }`.
 
 **Code snippet**
 
@@ -203,6 +214,26 @@ A string type representing the version.
 ```javascript
 const version = Dynamsoft.Core.CoreModule.getVersion();
 console.log(version);
+```
+
+## getModuleVersion
+
+Returns the versions of the modules in the loaded WebAssembly (.wasm) file(s). Call it after the .wasm files are loaded.
+
+```typescript
+static getModuleVersion(): Promise<WasmVersions>;
+```
+
+**Return Value**
+
+A promise that resolves with an object that maps each module, such as `CORE`, `CVR`, or `DBR`, to its version string.
+
+**Code snippet**
+
+```javascript
+await Dynamsoft.Core.CoreModule.loadWasm();
+const versions = await Dynamsoft.Core.CoreModule.getModuleVersion();
+console.log(versions);
 ```
 
 ## isModuleLoaded

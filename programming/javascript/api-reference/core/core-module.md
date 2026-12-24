@@ -23,6 +23,7 @@ This class defines common functionality in the Core module.
 | `static` [engineResourcePaths](./core-module-class.md#engineresourcepaths) | Configures the paths where the .wasm files and other necessary resources for modules are located. |
 | `static` [wasmLoadOptions](./core-module-class.md#wasmloadoptions)         | Configures the type of WebAssembly (.wasm) files to load.                                         |
 | `static` [getVersion()](./core-module-class.md#getversion)                 | Returns the version of the Core module.                                                           |
+| `static` [getModuleVersion()](./core-module-class.md#getmoduleversion)     | Returns the versions of the loaded modules.                                                       |
 | `static` [isModuleLoaded()](./core-module-class.md#ismoduleloaded)         | Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.                          |
 | `static` [loadWasm()](./core-module-class.md#loadwasm)                     | Initiates the loading process for the .wasm file(s).                                            |
 | `static` [onWasmLoadProgressChanged()](./core-module-class.md#onwasmloadprogresschanged) | An event that fires during the loading of a WebAssembly module (.wasm).           |
