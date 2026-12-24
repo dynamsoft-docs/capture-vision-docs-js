@@ -49,7 +49,7 @@ enum EnumCapturedResultItemType {
      * Indicates a parsed result item.
      * This type is used for items that have undergone further interpretation by Dynamsoft Code Parser, transforming raw data into a structured format.
      */
-    CRIT_PARSE_RESULT = 32,
+    CRIT_PARSED_RESULT = 32,
     /**
      * Indicates a enhanced image item.
      * This type is used for items that have undergone post-processing, such as adjustments to brightness, contrast, color mode, etc.
