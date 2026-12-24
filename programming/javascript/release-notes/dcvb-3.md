@@ -348,3 +348,27 @@ This release focuses on practical performance gains for production environments 
 - Added the `dcvData` package to host all potentially used resource files (such as machine learning models, code parser resources, preset template files, etc.).
 - Implemented conversion functionality between `ImageData` and image files, including both local and in-memory files.
 - Added utility functions for basic image processing tasks.
+
+### Changed
+
+#### Document Result Names
+
+The document results and the `ImageManager` class have new names in v3.x. Replace the v2.x names in your code as follows:
+
+| v2.x | v3.x |
+|------|------|
+| `detectedQuadResultItems` and `normalizedImageResultItems` of `CapturedResult`, which `capture()` returns | [`processedDocumentResult`]({{ site.dcvb_js_api }}capture-vision-router/interfaces/captured-result.html#processeddocumentresult) of `CapturedResult` |
+| `DetectedQuadsResult` and `NormalizedImagesResult` | [`ProcessedDocumentResult`]({{ site.ddn_js_api }}interfaces/processed-document-result.html) |
+| `detectedQuadResultItems` of `DetectedQuadsResult` | [`detectedQuadResultItems`]({{ site.ddn_js_api }}interfaces/processed-document-result.html#detectedquadresultitems) of `ProcessedDocumentResult` |
+| `normalizedImageResultItems` of `NormalizedImagesResult` | [`deskewedImageResultItems`]({{ site.ddn_js_api }}interfaces/processed-document-result.html#deskewedimageresultitems) or [`enhancedImageResultItems`]({{ site.ddn_js_api }}interfaces/processed-document-result.html#enhancedimageresultitems) of `ProcessedDocumentResult` |
+| `NormalizedImageResultItem` | [`DeskewedImageResultItem`]({{ site.ddn_js_api }}interfaces/deskewed-image-result-item.html) or [`EnhancedImageResultItem`]({{ site.ddn_js_api }}interfaces/enhanced-image-result-item.html) |
+| `location` of `NormalizedImageResultItem` | [`sourceLocation`]({{ site.ddn_js_api }}interfaces/deskewed-image-result-item.html#sourcelocation) of `DeskewedImageResultItem` |
+| `saveToFile()` of `NormalizedImageResultItem` | [`saveToFile()`]({{ site.dcvb_js_api }}utility/image-io.html#savetofile) of `ImageIO`, with the `imageData` of the item |
+| `onDetectedQuadsReceived()` and `onNormalizedImagesReceived()` of `CapturedResultReceiver` and `CapturedResultFilter` | [`onProcessedDocumentResultReceived()`]({{ site.dcvb_js_api }}capture-vision-router/captured-result-receiver.html#onprocesseddocumentresultreceived) |
+| `onNormalizedImagesReceived()` of `IntermediateResultReceiver` | [`onDeskewedImageReceived()`]({{ site.dcvb_js_api }}capture-vision-router/intermediate-result-receiver.html#ondeskewedimagereceived) or [`onEnhancedImageReceived()`]({{ site.dcvb_js_api }}capture-vision-router/intermediate-result-receiver.html#onenhancedimagereceived) |
+| `normalizedImages`, an array in `NormalizedImagesUnit` | `deskewedImage`, a single element in [`DeskewedImageUnit`]({{ site.ddn_js_api }}interfaces/deskewed-image-unit.html), or `enhancedImage`, a single element in [`EnhancedImageUnit`]({{ site.ddn_js_api }}interfaces/enhanced-image-unit.html) |
+| `CRIT_NORMALIZED_IMAGE` | [`CRIT_DESKEWED_IMAGE` or `CRIT_ENHANCED_IMAGE`]({{ site.dcvb_js_api }}core/enum-captured-result-item-type.html) |
+| `saveToFile()` of `ImageManager` | [`saveToFile()`]({{ site.dcvb_js_api }}utility/image-io.html#savetofile) of `ImageIO` |
+| `drawOnImage()` of `ImageManager` | [`drawOnImage()`]({{ site.dcvb_js_api }}utility/image-drawer.html#drawonimage) of `ImageDrawer` |
+
+`onDetectedQuadsReceived()` of `IntermediateResultReceiver` keeps its name.
