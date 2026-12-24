@@ -14,9 +14,9 @@ The `PDFReadingParameter` interface defines the structure of an object that is u
 
 ```typescript
 interface PDFReadingParameter {
-    mode: EnumPDFReadingMode;
-    dpi: number;
-    rasterDataSource: EnumRasterDataSource;
+    mode?: EnumPDFReadingMode;
+    dpi?: number;
+    rasterDataSource?: EnumRasterDataSource;
 } 
 ```
   
@@ -31,7 +31,7 @@ interface PDFReadingParameter {
 The mode of PDF reading.
 
 ```typescript
-mode: EnumPDFReadingMode;
+mode?: EnumPDFReadingMode;
 ```
 
 ## dpi
@@ -39,7 +39,7 @@ mode: EnumPDFReadingMode;
 The DPI (dots per inch) value.
 
 ```typescript
-dpi: number;
+dpi?: number;
 ```
 
 ## rasterDataSource
@@ -47,5 +47,5 @@ dpi: number;
 The rasterDataSource.
 
 ```typescript
-rasterDataSource: EnumRasterDataSource;
+rasterDataSource?: EnumRasterDataSource;
 ```

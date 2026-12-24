@@ -23,12 +23,12 @@ The `CapturedResult` interface describes the basic structure of a result object 
 > * dynamsoft-code-parser: [ParsedResult](https://www.dynamsoft.com/code-parser/docs/web/programming/javascript/api-reference/interfaces/parsed-result.html)
 
 ```typescript
-interface CapturedResult {
-    readonly originalImageHashId: string;
-    readonly originalImageTag: ImageTag;
-    readonly items: Array<CapturedResultItem>;
-    readonly errorCode: number;
-    readonly errorString: string;
+interface CapturedResult extends CapturedResultBase {
+    items: Array<CapturedResultItem>;
+    decodedBarcodesResult?: DecodedBarcodesResult;
+    recognizedTextLinesResult?: RecognizedTextLinesResult;
+    processedDocumentResult?: ProcessedDocumentResult;
+    parsedResult?: ParsedResult;
 }
 ```
 
@@ -43,6 +43,22 @@ The tag associated with the original image.
 ## items
 
 An array of [CapturedResultItem](./captured-result-item.md) objects representing the captured result items.
+
+## decodedBarcodesResult
+
+The decoded barcode results within the original image.
+
+## recognizedTextLinesResult
+
+The recognized text line results within the original image.
+
+## processedDocumentResult
+
+The processed document results within the original image.
+
+## parsedResult
+
+The parsed results within the original image.
 
 ## errorCode
 

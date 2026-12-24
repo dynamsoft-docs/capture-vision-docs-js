@@ -14,7 +14,7 @@ The `OriginalImageResultItem` interface extends the [CapturedResultItem](./captu
 
 ```typescript
 interface OriginalImageResultItem extends CapturedResultItem {
-    readonly imageData: DSImageData;
+    imageData: DSImageData;
     toCanvas: () => HTMLCanvasElement;
     toImage: (MIMEType: "image/png" | "image/jpeg") => HTMLImageElement;
     toBlob: (MIMEType: "image/png" | "image/jpeg") => Promise<Blob>;

@@ -205,7 +205,7 @@ True if the buffer is empty, false otherwise.
 Sets an error listener to receive notifications about errors that occur during image source operations. Implementing classes should invoke the listener's onErrorReceived method with relevant error details when error occur.
 
 ```typescript
-setErrorListener: (listener: ImageSourceErrorListener) => void;
+setErrorListener(listener: ImageSourceErrorListener): void;
 ```
 
 **Parameters**
