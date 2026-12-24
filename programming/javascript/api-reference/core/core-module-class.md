@@ -72,6 +72,10 @@ static engineResourcePaths: {
      */
     "dip"?: string;
     /**
+     * Specifies the resource path for the dynamsoft-capture-vision-dnn module.
+     */
+    "dnn"?: string;
+    /**
      * Specifies the resource path for the dynamsoft-core module.
      */
     "core"?: string;
@@ -107,6 +111,10 @@ static engineResourcePaths: {
      * Specifies the resource path for the dynamsoft-camera-enhancer module.
      */
     "dce"?: string;
+    /**
+     * Specifies the resource path for the dynamsoft-identity-utility module.
+     */
+    "identityutility"?: string;
         /** 
     * Specifies the resource path for the dynamsoft-capture-vision-data module.
     */
@@ -152,12 +160,18 @@ static wasmLoadOptions: {
      * Specifies the type of the .wasm files to load. See EnumWasmType.
      */
     "wasmType"?: EnumWasmType;
+    /**
+     * Specifies the number of threads for builds with pthread support.
+     */
+    "pthreadPoolSize"?: number;
 };
 ```
 
 **Properties**
 
 `wasmType` (Optional): The WebAssembly build to load. The value must be one of the members of [EnumWasmType](./enum-wasm-type.md), for example `"ml-simd-with-pdf"`.
+
+`pthreadPoolSize` (Optional): The number of threads for the builds with pthread (multi-threading) support. In a browser, the default is `navigator.hardwareConcurrency - 1`, and at least 5. A negative value throws an error.
 
 **Code snippet**
 
@@ -251,7 +265,7 @@ static onWasmLoadProgressChanged (filePath: string, tag: "starting"| "in progres
 
 `filePath` : The path of the wasm file.
 
-`tag`(Optional) : Indicates the ongoing status of the file download ("starting", "in progress", "completed").
+`tag` : Indicates the ongoing status of the file download ("starting", "in progress", "completed").
 
 `progress` : An object indicating the progress of the download, with `loaded` and `total` bytes.
 

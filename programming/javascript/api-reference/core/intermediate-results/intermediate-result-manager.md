@@ -16,6 +16,7 @@ The `IntermediateResultManager` class manages intermediate results generated dur
 | --------------------------------------------- | ---------------------------------------------------- |
 | [addResultReceiver](#addresultreceiver)       | Adds an intermediate result receiver.                |
 | [removeResultReceiver](#removeresultreceiver) | Removes an intermediate result receiver.             |
+| [removeAllResultReceivers](#removeallresultreceivers) | Removes all intermediate result receivers.   |
 | [getOriginalImage](#getoriginalimage)         | Gets the original image data.                        |
 
 ### addResultReceiver
@@ -41,6 +42,18 @@ removeResultReceiver(receiver: IntermediateResultReceiver): Promise<void>;
 **Parameters**
 
 `receiver`: The intermediate result receiver to remove.
+
+### removeAllResultReceivers
+
+Removes all intermediate result receivers from the manager.
+
+```typescript
+removeAllResultReceivers(): Promise<void>;
+```
+
+**Parameters**
+
+None.
 
 ### getOriginalImage
 
