@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Interface Corner - Dynamsoft Core Module JS Edition API Reference
-description: This page shows the JS edition of the class Corner in Dynamsoft Core Module.
+description: This page shows the JS edition of the interface Corner in Dynamsoft Core Module.
 keywords: corner, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
