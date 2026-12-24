@@ -31,5 +31,7 @@ The APIs for this class are:
 | API                                                                          | Description                                                             |
 | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
 | `static` [getDeviceUUID](./license-manager.md#getdeviceuuid)                 | Returns the unique identifier of the device.                            |
+| `static` [getDeviceFriendlyName](./license-manager.md#getdevicefriendlyname) | Returns the friendly name of the device.                               |
 | `static` [initLicense](./license-manager.md#initlicense)                     | Initializes the license for the application using a license key.        |
+| `static` [licenseServer](./license-manager.md#licenseserver)                 | Gets or sets the license server URLs.                                   |
 | `static` [setDeviceFriendlyName](./license-manager.md#setdevicefriendlyname) | Assigns a distinctive name to the device, correlating it with its UUID. |

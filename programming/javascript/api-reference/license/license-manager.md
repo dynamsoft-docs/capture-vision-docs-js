@@ -15,7 +15,9 @@ The LicenseManager class provides a set of APIs to manage the licensing for the 
 | API                                                      | Description                                                             |
 | -------------------------------------------------------- | ----------------------------------------------------------------------- |
 | `static` [getDeviceUUID](#getdeviceuuid)                 | Returns the unique identifier of the device.                            |
+| `static` [getDeviceFriendlyName](#getdevicefriendlyname) | Returns the friendly name of the device.                               |
 | `static` [initLicense](#initlicense)                     | Initializes the license for the application using a license key.        |
+| `static` [licenseServer](#licenseserver)                 | Gets or sets the license server URLs.                                   |
 | `static` [setDeviceFriendlyName](#setdevicefriendlyname) | Assigns a distinctive name to the device, correlating it with its UUID. |
 
 ## getDeviceUUID
@@ -56,12 +58,8 @@ A promise.
 
 ```javascript
 Dynamsoft.License.LicenseManager.initLicense("your-license-key", {executeNow: true})
-  .then(result => {
-    if (result?.message) {
-      console.log("License Message:", result.message);
-    } else {
-      console.log("License initialized successfully");
-    }
+  .then(() => {
+    console.log("License initialized successfully");
   })
   .catch(error => {
     console.error("License initialization failed:", error);
@@ -88,3 +86,31 @@ static setDeviceFriendlyName(name: string): void;
 **Return Value**
 
 `void`
+
+## getDeviceFriendlyName
+
+Returns the friendly name that was set for the device. The default is an empty string.
+
+```typescript
+static getDeviceFriendlyName(): string;
+```
+
+**Return Value**
+
+The friendly name of the device.
+
+## licenseServer
+
+Gets or sets the license server URLs.
+
+> Set this property before you call `createInstance()`, `loadWasm()`, or `initLicense()` with `executeNow`. After the license starts to load, a change throws an error.
+
+```typescript
+static licenseServer: string | string[];
+```
+
+**Code snippet**
+
+```javascript
+Dynamsoft.License.LicenseManager.licenseServer = "https://your-license-server/";
+```
