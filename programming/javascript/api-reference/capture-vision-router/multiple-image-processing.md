@@ -24,6 +24,7 @@ breadcrumbText: CVR JavaScript CaptureVisionRouter
 | [startCapturing()](#startcapturing)                   | Initiates a capturing process based on a specified template.                           |
 | [stopCapturing()](#stopcapturing)                     | Stops the capturing process.                                                           |
 | [switchCapturingTemplate()](#switchcapturingtemplate) | Switches the currently active capturing template during the image processing workflow. |
+| [isCapturing](#iscapturing)                           | Returns whether the `CaptureVisionRouter` instance is capturing. |
 
 <!-- 
 | [addImageSourceStateListener()](#addimagesourcestatelistener)       | Adds an `ImageSourceStateListener` object that monitors changes in the state of an image source. |
@@ -476,6 +477,24 @@ router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 await router.startCapturing("ReadSingleBarcode");
 // ...
 router.stopCapturing();
+```
+
+## isCapturing
+
+Returns whether the `CaptureVisionRouter` instance is capturing. This property is read-only.
+
+**Syntax**
+
+```typescript
+readonly isCapturing: boolean;
+```
+
+**Code snippet**
+
+```javascript
+if (router.isCapturing) {
+    router.stopCapturing();
+}
 ```
 
 ## switchCapturingTemplate

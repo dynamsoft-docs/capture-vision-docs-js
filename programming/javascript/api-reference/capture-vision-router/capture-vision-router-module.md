@@ -13,7 +13,7 @@ permalink: /programming/javascript/api-reference/capture-vision-router/capture-v
 
 # DynamsoftCaptureVisionRouter Module
 
-The CaptureVisionRouter module is defined in the namespace `Dynamsoft.CVR`. It consists of the classes `CaptureVisionRouter`, `CaptureVisionRouterModule`, `CapturedResultReceiver`, `IntermediateResultManager`, `IntermediateResultReceiver` and a few interfaces and enumerations.
+The CaptureVisionRouter module is defined in the namespace `Dynamsoft.CVR`. It consists of the classes `CaptureVisionRouter`, `CaptureVisionRouterModule`, `CapturedResultReceiver`, `IntermediateResultManager`, `IntermediateResultReceiver`, `BufferedItemsManager` and a few interfaces and enumerations.
 
 ## CaptureVisionRouter Class
 
@@ -32,6 +32,7 @@ The `CaptureVisionRouter` class defines how a user interacts with image-processi
 | Name                                              | Description                                                                                   |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | [capture()](./single-image-processing.md#capture) | Processes a single image or file to derive important information. |
+| [captureMultiPages()](./single-image-processing.md#capturemultipages) | Processes a multi-page PDF file and returns the extracted content for each page. |
 
 ### Multiple-Image Processing
 
@@ -41,11 +42,14 @@ The `CaptureVisionRouter` class defines how a user interacts with image-processi
 | [getInput()](./multiple-image-processing.md#getinput)                               | Returns the image source object.                                                       |
 | [addResultReceiver()](./multiple-image-processing.md#addresultreceiver)             | Adds a `CapturedResultReceiver` object as the receiver of captured results.            |
 | [removeResultReceiver()](./multiple-image-processing.md#removeresultreceiver)       | Removes the specified `CapturedResultReceiver` object.                                 |
+| [removeAllResultReceivers()](./multiple-image-processing.md#removeallresultreceivers) | Removes all `CapturedResultReceiver` objects. |
 | [addResultFilter()](./multiple-image-processing.md#addresultfilter)                 | Adds a `MultiFrameResultCrossFilter` object to filter non-essential results.           |
 | [removeResultFilter()](./multiple-image-processing.md#removeresultfilter)           | Removes the specified `MultiFrameResultCrossFilter` object.                            |
+| [removeAllResultFilters()](./multiple-image-processing.md#removeallresultfilters) | Removes all `MultiFrameResultCrossFilter` objects. |
 | [startCapturing()](./multiple-image-processing.md#startcapturing)                   | Initiates a capturing process based on a specified template.                           |
 | [stopCapturing()](./multiple-image-processing.md#stopcapturing)                     | Stops the capturing process.                                                           |
 | [switchCapturingTemplate()](./multiple-image-processing.md#switchcapturingtemplate) | Switches the currently active capturing template during the image processing workflow. |
+| [isCapturing](./multiple-image-processing.md#iscapturing) | Returns whether the `CaptureVisionRouter` instance is capturing. |
 
 <!-- | [addImageSourceStateListener()](./multiple-image-processing.md#addimagesourcestatelistener)       | Adds an `ImageSourceStateListener` object that monitors changes in the state of an image source. |
 | [removeImageSourceStateListener()](./multiple-image-processing.md#removeimagesourcestatelistener) | Removes the specified `ImageSourceStateListener` object.                                     | -->
@@ -58,7 +62,7 @@ The `CaptureVisionRouter` class defines how a user interacts with image-processi
 | Name                                                           | Description                                                                                                                  |
 | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | [initSettings()](./settings.md#initsettings)                   | Initializes settings with either a file or a string.                                                                         |
-| [outputSettings()](./settings.md#outputsettings)               | Outputs a `CaptureVisionTemplate` specified by its name to a string.                                                         |
+| [outputSettings()](./settings.md#outputsettings)               | Outputs a `CaptureVisionTemplate` specified by its name as an object.                                                         |
 | [outputSettingsToFile](./settings.md#outputsettingstofile)     | Generates a Blob object or initiates a JSON file download containing the settings for the specified `CaptureVisionTemplate`. |
 | [getSimplifiedSettings()](./settings.md#getsimplifiedsettings) | Retrieves a JSON object that contains simplified settings for the specified `CaptureVisionTemplate`.                         |
 | [getTemplateNames()](./settings.md#gettemplatenames)           | Retrieves the names of all the currently available templates.                         |
@@ -79,6 +83,9 @@ The `CaptureVisionRouter` class defines how a user interacts with image-processi
 | `static` [appendDLModelBuffer()](./auxiliary.md#appenddlmodelbuffer)          | Loads a specific data file containing recognition information.       |
 | [onDataLoadProgressChanged()](./auxiliary.md#ondataloadprogresschanged)                        | An event that fires during the loading of a recognition data file (.data). |
 | [onCaptureError()](./auxiliary.md#oncaptureerror)                        | An event that fires when an error occurs from the start of the capturing process. |
+| `static` [setGlobalIntraOpNumThreads()](./auxiliary.md#setglobalintraopnumthreads) | Sets the global number of threads used internally for model execution. |
+| `static` [clearDLModelBuffers()](./auxiliary.md#cleardlmodelbuffers) | Clears all deep learning models from the buffer to free memory. |
+| [getBufferedItemsManager()](./auxiliary.md#getbuffereditemsmanager) | Returns an object, of type `BufferedItemsManager`, that manages buffered items. |
 
 ## CaptureVisionRouterModule Class
 
@@ -109,6 +116,7 @@ The `IntermediateResultManager` class is responsible for handling intermediate r
 | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | [addResultReceiver()](./intermediate-result-manager.md#addresultreceiver)       | Adds an `IntermediateResultReceiver` object as the receiver of intermediate results. |
 | [removeResultReceiver()](./intermediate-result-manager.md#removeresultreceiver) | Removes the specified `IntermediateResultReceiver` object.                          |
+| [removeAllResultReceivers()](./intermediate-result-manager.md#removeallresultreceivers) | Removes all `IntermediateResultReceiver` objects. |
 | [getOriginalImage()](./intermediate-result-manager.md#getoriginalimage)         | Retrieves the original image data.                                                  |
 
 ## IntermediateResultReceiver Class
@@ -117,6 +125,7 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 
 | Name                                                                                                                               | Description                                                                 |
 | ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| [getObservationParameters()](./intermediate-result-receiver.md#getobservationparameters) | Gets the observed parameters of the intermediate result receiver. |
 | [onTaskResultsReceived()](./intermediate-result-receiver.md#ontaskresultsreceived)                                                 | Event triggered when task results are received.                             |
 | [onPredetectedRegionsReceived()](./intermediate-result-receiver.md#onpredetectedregionsreceived)                                   | Event triggered when pre-detected regions are received.                     |
 | [onLocalizedBarcodesReceived()](./intermediate-result-receiver.md#onlocalizedbarcodesreceived)                                     | Event triggered when localized barcodes are received.                       |
@@ -124,6 +133,7 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 | [onLocalizedTextLinesReceived()](./intermediate-result-receiver.md#onlocalizedtextlinesreceived)                                   | Event triggered when localized text lines are received.                     |
 | [onRecognizedTextLinesReceived()](./intermediate-result-receiver.md#onrecognizedtextlinesreceived)                                 | Event triggered when recognized text lines are received.                    |
 | [onDetectedQuadsReceived()](./intermediate-result-receiver.md#ondetectedquadsreceived)                                             | Event triggered when detected quads are received.                           |
+| [onDeskewedImageReceived()](./intermediate-result-receiver.md#ondeskewedimagereceived) | Event triggered when a deskewed image is received. |
 | [onColourImageUnitReceived()](./intermediate-result-receiver.md#oncolourimageunitreceived)                                         | Event triggered when a colour image unit is received.                       |
 | [onScaledColourImageUnitReceived()](./intermediate-result-receiver.md#onscaledcolourimageunitreceived)                             | Event triggered when a scaled colour image unit is received.                |
 | [onGrayscaleImageUnitReceived()](./intermediate-result-receiver.md#ongrayscaleimageunitreceived)                                   | Event triggered when a grayscale image unit is received.                    |
@@ -137,6 +147,7 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 | [onLineSegmentsUnitReceived()](./intermediate-result-receiver.md#onlinesegmentsunitreceived)                                       | Event triggered when a line segments unit is received.                      |
 | [onTextZonesUnitReceived()](./intermediate-result-receiver.md#ontextzonesunitreceived)                                             | Event triggered when a text zones unit is received.                         |
 | [onTextRemovedBinaryImageUnitReceived()](./intermediate-result-receiver.md#ontextremovedbinaryimageunitreceived)                   | Event triggered when a text-removed binary image unit is received.          |
+| [onShortLinesUnitReceived()](./intermediate-result-receiver.md#onshortlinesunitreceived) | Event triggered when a short lines unit is received. |
 | [onLongLinesUnitReceived()](./intermediate-result-receiver.md#onlonglinesunitreceived)                                             | Event triggered when a long lines unit is received.                         |
 | [onCornersUnitReceived()](./intermediate-result-receiver.md#oncornersunitreceived)                                                 | Event triggered when a corners unit is received.                            |
 | [onCandidateQuadEdgesUnitReceived()](./intermediate-result-receiver.md#oncandidatequadedgesunitreceived)                           | Event triggered when a candidate quad edges unit is detected.              |
@@ -144,6 +155,10 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 | [onScaledBarcodeImageUnitReceived()](./intermediate-result-receiver.md#onscaledbarcodeimageunitreceived)                       | Event triggered when a scaled-up barcode image unit is received.            |
 | [onDeformationResistedBarcodeImageUnitReceived()](./intermediate-result-receiver.md#ondeformationresistedbarcodeimageunitreceived) | Event triggered when a deformation-resisted barcode image unit is received. |
 | [onComplementedBarcodeImageUnitReceived()](./intermediate-result-receiver.md#oncomplementedbarcodeimageunitreceived)               | Event triggered when a complemented barcode image unit is received.         |
+| [onRawTextLinesUnitReceived()](./intermediate-result-receiver.md#onrawtextlinesunitreceived) | Event triggered when a raw text lines unit is received. |
+| [onLogicLinesUnitReceived()](./intermediate-result-receiver.md#onlogiclinesunitreceived) | Event triggered when a logic lines unit is received. |
+| [onEnhancedImageReceived()](./intermediate-result-receiver.md#onenhancedimagereceived) | Event triggered when an enhanced image is received. |
+| [onTargetROIResultsReceived()](./intermediate-result-receiver.md#ontargetroiresultsreceived) | Event triggered when all tasks for the target ROI are completed and the results are deduplicated. |
 
 ## BufferedItemsManager Class
 
@@ -170,6 +185,7 @@ The `BufferedItemsManager` class is responsible for storing sample data generate
 ## Enums
 
 * [EnumImageSourceState](./enum-image-source-state.html?lang=js)
+* [EnumPresetTemplate](./enum-preset-template.html?lang=js)
 
 <!-- 
 * [EnumPresetTemplate]({{ site.enums }}capture-vision-router/preset-template.html?lang=js)

@@ -19,6 +19,7 @@ breadcrumbText: CVR JavaScript CaptureVisionRouter
 | [onCaptureError](#oncaptureerror)                        | An event that fires when an error occurs from the start of the capturing process. |
 | `static` [setGlobalIntraOpNumThreads](#setglobalintraopnumthreads)                        | Sets the global number of threads used internally for model execution. |
 | `static` [clearDLModelBuffers](#cleardlmodelbuffers)                        | Clears all deep learning models from buffer to free up memory. |
+| [getBufferedItemsManager()](#getbuffereditemsmanager) | Returns an object, of type `BufferedItemsManager`, that manages buffered items. |
 
 ## maxImageSideLength
 
@@ -81,7 +82,7 @@ static onDataLoadProgressChanged (filePath: string, tag: "starting"| "in progres
 
 `filePath` : The path of the recognition data file.
 
-`tag`(Optional) : Indicates the ongoing status of the file download ("starting", "in progress", "completed").
+`tag` : Indicates the ongoing status of the file download ("starting", "in progress", "completed").
 
 `progress` : An object indicating the progress of the download, with `loaded` and `total` bytes.
 
@@ -174,3 +175,24 @@ await CaptureVisionRouter.clearDLModelBuffers();
 **Remarks**
 
 Introduced in Dynamsoft Barcode Reader Bundle version 11.2.2000 and Dynamsoft Capture Vision Bundle version 3.2.2000.
+
+## getBufferedItemsManager
+
+Returns an object, of type `BufferedItemsManager`, that manages buffered items.
+
+**Syntax**
+
+```typescript
+getBufferedItemsManager(): BufferedItemsManager;
+```
+
+**Return value**
+
+The [`BufferedItemsManager`](./buffered-items-manager.md) object.
+
+**Code snippet**
+
+```javascript
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+const bufferedItemsManager = router.getBufferedItemsManager();
+```
