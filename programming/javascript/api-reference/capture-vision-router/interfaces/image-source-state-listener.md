@@ -48,4 +48,4 @@ router.addImageSourceStateListener(imageSourceStateListener);
 
 **See Also**
 
-* [EnumImageSourceState]({{ site.enums }}core/image-source-state.html?lang=js)
+* [EnumImageSourceState]({{ site.dcvb_js_api }}core/enum-image-source-state.html?lang=js)

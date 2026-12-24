@@ -12,7 +12,7 @@ dcvb_architecture: /capture-vision/docs/core/architecture/
 dcvb_parameters: /capture-vision/docs/core/parameters/reference/
 dcvb_parameter_file: /capture-vision/docs/core/parameters/file/
 dcvb_enums: /capture-vision/docs/core/enums/
-license_activation: /capture-vision/docs/core/license/
+license_activation: /capture-vision/docs/core/license-activation/
 
 dcvb_js: /capture-vision/docs/web/programming/javascript/
 dcvb_js_api: /capture-vision/docs/web/programming/javascript/api-reference/
