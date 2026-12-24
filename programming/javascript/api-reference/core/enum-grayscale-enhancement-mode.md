@@ -54,7 +54,7 @@ enum EnumGrayscaleEnhancementMode
     /**
      * Placeholder value with no functional meaning.
      */
-    GEM_END = 0xFFFFFFFF,
+    GEM_END = -1,
     /**
      * Reserved for future use. This setting is part of the grayscale enhancement mode but is
      * currently not defined for public use. It's reserved for internal development or future enhancements. 

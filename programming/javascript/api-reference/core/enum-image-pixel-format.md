@@ -22,7 +22,7 @@ codeAutoHeight: true
 enum EnumImagePixelFormat {
    /** 0:Black, 1:White. */
    IPF_BINARY = 0,
-   /** 0: black, 255: white. foreground (bars) are white, background (spaces) are black. */
+   /** 0: white, 1: black. */
    IPF_BINARYINVERTED = 1,
    /** 8bit gray. */
    IPF_GRAYSCALED = 2,

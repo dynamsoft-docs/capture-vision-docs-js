@@ -45,7 +45,7 @@ enum EnumGrayscaleTransformationMode
     /**
      * Placeholder value with no functional meaning.
      */
-    GTM_END = 0xFFFFFFFF,
+    GTM_END = -1,
     /**
      * Reserved for future expansion or internal use. This placeholder indicates a grayscale transformation mode that is
      * not currently defined for public use but may be utilized for upcoming features or reserved for specific, undocumented adjustments.

@@ -88,3 +88,7 @@ enum EnumIntermediateResultUnitType {
     IRUT_ALL = 0xFFFFFFFFFFFFFFFF
 }
 ```
+
+**Remarks**
+
+In JavaScript, `EnumIntermediateResultUnitType` is a constant object, and its members are `bigint` values. Combine them with the `|` operator.
