@@ -14,11 +14,11 @@ The `ImageDrawer` class provides APIs for drawing shapes on images.
 
 | Name                          | Description                                                    |
 | ----------------------------  | -------------------------------------------------------------- |
-| [drawOnImage()](#drawonimage) | Draws various shapes on an image, and save it in PNG format.   |
+| [drawOnImage()](#drawonimage) | Draws various shapes on an image, and saves it in PNG format.   |
 
 ## drawOnImage
 
-This method draws various shapes on an image, and save it in PNG format.
+This method draws various shapes on an image, and saves it in PNG format.
 
 ```typescript
 class ImageDrawer {

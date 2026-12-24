@@ -1,7 +1,7 @@
 ---
 layout: home-page
-title: Documentaiton for the Web - Dynamsoft Capture Vision
-description: This is the index page for Dynamsoft Capture Vision Documentaiton for the Web
+title: Documentation for the Web - Dynamsoft Capture Vision
+description: This is the index page for Dynamsoft Capture Vision Documentation for the Web
 keywords: CaptureVision, Capture, web, javascript, js, browser
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

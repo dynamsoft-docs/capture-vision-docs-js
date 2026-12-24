@@ -11,7 +11,7 @@ ignore: true
 
 # CapturedResultBase
 
-The `CapturedResultBase` interface describes the base structure of all captured result object returned by Dynamsoft Capture Vision Router.
+The `CapturedResultBase` interface describes the base structure of all captured result objects returned by Dynamsoft Capture Vision Router.
 
 ```typescript
 interface CapturedResultBase {

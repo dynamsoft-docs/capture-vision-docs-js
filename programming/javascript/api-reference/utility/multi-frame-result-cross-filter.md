@@ -27,8 +27,8 @@ The `MultiFrameResultCrossFilter` class offers a set of API functions designed f
 | [isResultDeduplicationEnabled()](#isresultdeduplicationenabled)         | Checks if deduplication is active for a given result item type.                              |
 | [setDuplicateForgetTime()](#setduplicateforgettime)                     | Sets the interval during which duplicates are disregarded for specific result item types.    |
 | [getDuplicateForgetTime()](#getduplicateforgettime)                     | Retrieves the interval during which duplicates are disregarded for a given result item type. |
-| [setMaxOverlappingFrames()](#setmaxoverlappingframes)                   | Set the maximum overlapping frames count for a given result item type.                       |
-| [getMaxOverlappingFrames()](#getmaxoverlappingframes)                   | Get the maximum overlapping frames count for a given result item type.                       |
+| [setMaxOverlappingFrames()](#setmaxoverlappingframes)                   | Sets the maximum overlapping frames count for a given result item type.                       |
+| [getMaxOverlappingFrames()](#getmaxoverlappingframes)                   | Gets the maximum overlapping frames count for a given result item type.                       |
 | [onOriginalImageResultReceived()](#onoriginalimageresultreceived)       | Event triggered when the original images are received.                                       |
 | [onDecodedBarcodesReceived()](#ondecodedbarcodesreceived)               | Event triggered when the decoded barcodes are received.                                      |
 | [onRecognizedTextLinesReceived()](#onrecognizedtextlinesreceived)       | Event triggered when the recognized text lines are received.                                 |
@@ -38,7 +38,7 @@ The `MultiFrameResultCrossFilter` class offers a set of API functions designed f
 
 Enables or disables the latest overlapping of specific result item types.
 
-> Please note that this feature is currently only available for barcodes reading.
+> Please note that this feature is currently only available for barcode reading.
 
 ```typescript
 enableLatestOverlapping(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", enabled: boolean): void;
@@ -273,7 +273,7 @@ The set interval for the specified item type.
 
 ### setMaxOverlappingFrames
 
-Set the maximum overlapping frames count for a given result item type.
+Sets the maximum overlapping frames count for a given result item type.
 
 ```typescript
 setMaxOverlappingFrames(resultItemTypes: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image", maxOverlappingFrames: number): void;
@@ -295,7 +295,7 @@ None.
 
 ### getMaxOverlappingFrames
 
-Get the maximum overlapping frames count for a given result item type.
+Gets the maximum overlapping frames count for a given result item type.
 
 ```typescript
 getMaxOverlappingFrames(resultItemType: Core.EnumCapturedResultItemType | "barcode" | "text_line" | "detected_quad" | "deskewed_image"): number;

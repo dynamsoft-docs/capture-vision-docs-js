@@ -78,7 +78,7 @@ The `CaptureVisionRouter` class defines how a user interacts with image-processi
 | [maxImageSideLength](./auxiliary.md#maximagesidelength)                        | Limits the maximum pixel value of the longest side of an image during the processing workflow.       |
 | [appendModelBuffer()](./auxiliary.md#appendmodelbuffer)                        | Loads a specific data file containing recognition information.       |
 | [onDataLoadProgressChanged()](./auxiliary.md#ondataloadprogresschanged)                        | An event that fires during the loading of a recognition data file (.data). |
-| [onCaptureError()](./auxiliary.md#oncaptureerror)                        | An event that fires when an error occurs from the start of capturing process. |
+| [onCaptureError()](./auxiliary.md#oncaptureerror)                        | An event that fires when an error occurs from the start of the capturing process. |
 
 ## CaptureVisionRouterModule Class
 
@@ -103,11 +103,11 @@ The `CapturedResultReceiver` class is designed as a standardized way for retriev
 
 ## IntermediateResultManager Class
 
-The `IntermediateResultManager` class is responsible for handling intermediate results obtained during the process of an image. It offers methods to both register and deregister receivers of these intermediate results, as well as to retrieve the original image data.
+The `IntermediateResultManager` class is responsible for handling intermediate results obtained during the processing of an image. It offers methods to both register and deregister receivers of these intermediate results, as well as to retrieve the original image data.
 
 | Name                                                                            | Description                                                                         |
 | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [addResultReceiver()](./intermediate-result-manager.md#addresultreceiver)       | Adds a `IntermediateResultReceiver` object as the receiver of intermediate results. |
+| [addResultReceiver()](./intermediate-result-manager.md#addresultreceiver)       | Adds an `IntermediateResultReceiver` object as the receiver of intermediate results. |
 | [removeResultReceiver()](./intermediate-result-manager.md#removeresultreceiver) | Removes the specified `IntermediateResultReceiver` object.                          |
 | [getOriginalImage()](./intermediate-result-manager.md#getoriginalimage)         | Retrieves the original image data.                                                  |
 
@@ -139,8 +139,8 @@ The `IntermediateResultReceiver` class is designed as a standardized way for ret
 | [onTextRemovedBinaryImageUnitReceived()](./intermediate-result-receiver.md#ontextremovedbinaryimageunitreceived)                   | Event triggered when a text-removed binary image unit is received.          |
 | [onLongLinesUnitReceived()](./intermediate-result-receiver.md#onlonglinesunitreceived)                                             | Event triggered when a long lines unit is received.                         |
 | [onCornersUnitReceived()](./intermediate-result-receiver.md#oncornersunitreceived)                                                 | Event triggered when a corners unit is received.                            |
-| [onCandidateQuadEdgesUnitReceived()](./intermediate-result-receiver.md#oncandidatequadedgesunitreceived)                           | Event triggered when a candidate quad edges unit are detected.              |
-| [onCandidateBarcodeZonesUnitReceived()](./intermediate-result-receiver.md#oncandidatebarcodezonesunitreceived)                     | Event triggered when a candidate barcode zones unit are detected.           |
+| [onCandidateQuadEdgesUnitReceived()](./intermediate-result-receiver.md#oncandidatequadedgesunitreceived)                           | Event triggered when a candidate quad edges unit is detected.              |
+| [onCandidateBarcodeZonesUnitReceived()](./intermediate-result-receiver.md#oncandidatebarcodezonesunitreceived)                     | Event triggered when a candidate barcode zones unit is detected.           |
 | [onScaledUpBarcodeImageUnitReceived()](./intermediate-result-receiver.md#onscaledupbarcodeimageunitreceived)                       | Event triggered when a scaled-up barcode image unit is received.            |
 | [onDeformationResistedBarcodeImageUnitReceived()](./intermediate-result-receiver.md#ondeformationresistedbarcodeimageunitreceived) | Event triggered when a deformation-resisted barcode image unit is received. |
 | [onComplementedBarcodeImageUnitReceived()](./intermediate-result-receiver.md#oncomplementedbarcodeimageunitreceived)               | Event triggered when a complemented barcode image unit is received.         |
@@ -151,7 +151,7 @@ The `BufferedItemsManager` class is responsible for storing sample data generate
 
 | Name                                                                                     | Description                                   |
 | ---------------------------------------------------------------------------------------- | --------------------------------------------- |
-| [getMaxBufferedItems()](./buffered-items-manager.md#getmaxbuffereditems)                 | Gets the buffered recognized character items. |
+| [getMaxBufferedItems()](./buffered-items-manager.md#getmaxbuffereditems)                 | Gets the maximum number of buffered items.    |
 | [setMaxBufferedItems()](./buffered-items-manager.md#setmaxbuffereditems)                 | Sets the maximum number of buffered items.    |
 | [getBufferedCharacterItemSet()](./buffered-items-manager.md#getbufferedcharacteritemset) | Gets the buffered recognized character items. |
 

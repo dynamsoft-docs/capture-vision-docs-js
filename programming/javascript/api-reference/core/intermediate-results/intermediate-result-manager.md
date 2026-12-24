@@ -10,13 +10,13 @@ noTitleIndex: true
 
 # IntermediateResultManager
 
-The `IntermediateResultManager` class manages intermediate results generated during data capturing. It provides methods to add and remove intermediate result receivers, as well as to get original image data using an image hash id.
+The `IntermediateResultManager` class manages intermediate results generated during data capturing. It provides methods to add and remove intermediate result receivers, as well as to get original image data.
 
 | Name                                     | Description                                          |
 | --------------------------------------------- | ---------------------------------------------------- |
 | [addResultReceiver](#addresultreceiver)       | Adds an intermediate result receiver.                |
 | [removeResultReceiver](#removeresultreceiver) | Removes an intermediate result receiver.             |
-| [getOriginalImage](#getoriginalimage)         | Gets the original image data using an image hash id. |
+| [getOriginalImage](#getoriginalimage)         | Gets the original image data.                        |
 
 ### addResultReceiver
 
@@ -44,7 +44,7 @@ removeResultReceiver(receiver: IntermediateResultReceiver): void;
 
 ### getOriginalImage
 
-Gets the original image data using an image hash id.
+Gets the original image data.
 
 ```typescript
 getOriginalImage(imageHashId: string): Promise<Core.DSImageData>;
@@ -56,4 +56,4 @@ getOriginalImage(imageHashId: string): Promise<Core.DSImageData>;
 
 **Return value**
 
-Returns a promise to the DSImageData object containing the original image data.
+The DSImageData object containing the original image data.

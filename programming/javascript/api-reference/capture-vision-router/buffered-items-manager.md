@@ -14,7 +14,7 @@ The `BufferedItemsManager` class is used to manage the buffered items. It provid
 
 | Name                                                           | Description                                                                         |
 | -------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [getMaxBufferedItems()](#getmaxbuffereditems)                  | Gets the buffered recognized character items.                                       |
+| [getMaxBufferedItems()](#getmaxbuffereditems)                  | Gets the maximum number of buffered items.                                          |
 | [setMaxBufferedItems()](#setmaxbuffereditems)                  | Sets the maximum number of buffered items.                                          |
 | [getBufferedCharacterItemSet()](#getbufferedcharacteritemset)  | Gets the buffered recognized character items.                                       |
 
@@ -34,7 +34,7 @@ None.
 
 **Return Value**
 
-Returns the max count of buffered items.
+A promise that resolves with the maximum number of buffered items.
 
 **Code snippet**
 
@@ -61,7 +61,7 @@ setMaxBufferedItems(count: number): void;
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 
@@ -86,7 +86,7 @@ None.
 
 **Return value**
 
-The `BufferedCharacterItemSet`.
+A promise that resolves with the `BufferedCharacterItemSet`.
 
 **See Also**
 

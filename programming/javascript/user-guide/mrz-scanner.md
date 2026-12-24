@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Scan & Parse MRZ  - Dynamsoft Capture Vision JavaScript Edition
-description: This page introduces how to use Dynamsoft Capture Vision JS edition to recognize the Machine-Readable Zone (MRZ) on a passport or ID card and converts the encoded strings into human-readable fields.
+description: This page introduces how to use Dynamsoft Capture Vision JS edition to recognize the Machine-Readable Zone (MRZ) on a passport or ID card and convert the encoded strings into human-readable fields.
 keywords: JavaScript, scan mrz, read mrz, scan passport, read passport, scan id mrz, read id mrz
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -71,7 +71,7 @@ The MRZ (Machine Readable Zone) in TD2 format  consists of 2 lines, with each li
 The MRZ (Machine Readable Zone) in TD3 format consists of 2 lines, with each line containing 44 characters.
 
 <div>
-   <img src="{{ site.dcvb_root }}programming/assets/td3-passport.png" alt="Example of MRZ in TD2 format" width="88%" />
+   <img src="{{ site.dcvb_root }}programming/assets/td3-passport.png" alt="Example of MRZ in TD3 format" width="88%" />
 </div>
 
 ### Web demo
@@ -246,7 +246,7 @@ await cvRouter.addResultReceiver(resultReceiver);
 
 You can download the SDK from npm and host it yourself.
 
-> Note that you need to get few more assisting packages.
+> Note that you need to get a few more assisting packages.
 
 ```cmd
 npm i dynamsoft-capture-vision-bundle@2.4.2200 -E
@@ -256,7 +256,7 @@ npm i dynamsoft-capture-vision-dnn@1.0.20 -E
 npm i dynamsoft-label-recognizer-data@1.0.11 -E
 ```
 
-The resources are located at the path `node_modules/<pkg>`, without `@<version>`. You must copy "dynamsoft-xxx" packages elsewhere and add `@<version>`. The `<version>` can be obtained from `package.json` of each package. You can typically include SDK like this:
+The resources are located at the path `node_modules/<pkg>`, without `@<version>`. You must copy "dynamsoft-xxx" packages elsewhere and add `@<version>`. The `<version>` can be obtained from `package.json` of each package. You can typically include the SDK like this:
 
 ```html
 <script src="path/to/dynamsoft-capture-vision-bundle/dist/dcv.bundle.js"></script>
@@ -295,8 +295,8 @@ This project requires the following features to work:
 
   When deploying your application / website for production, make sure to serve it via a secure HTTPS connection. This is required for two reasons
   
-  - Access to the camera video stream is only granted in a security context. Most browsers impose this restriction.
-  > Some browsers like Chrome may grant the access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and test.
+  - Access to the camera video stream is only granted in a secure context. Most browsers impose this restriction.
+  > Some browsers like Chrome may grant access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and testing.
   
   - Dynamsoft License requires a secure context to work.
 
@@ -321,7 +321,7 @@ The following table is a list of supported browsers based on the above requireme
   |     Edge     |       v79+       |
   |    Safari    |       v14+       |
 
-  <sup>1</sup> devices running iOS needs to be on iOS 14.3+ for camera video streaming to work in Chrome, Firefox or other Apps using webviews.
+  <sup>1</sup> devices running iOS need to be on iOS 14.3+ for camera video streaming to work in Chrome, Firefox or other Apps using webviews.
 
 Apart from the browsers, the operating systems may impose some limitations of their own that could restrict the use of the SDK. Browser compatibility ultimately depends on whether the browser on that particular operating system supports the features listed above.
 

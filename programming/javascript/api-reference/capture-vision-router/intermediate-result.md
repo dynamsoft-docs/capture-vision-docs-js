@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: CaptureVisionRouter Settings - Dynamsoft Capture Vision JavaScript Edition API
+title: CaptureVisionRouter Intermediate Result - Dynamsoft Capture Vision JavaScript Edition API
 description: This page introduces APIs related to the Intermediate-result of CaptureVisionRouter of Dynamsoft Capture Vision JavaScript Edition.
 keywords: capture vision, router, Intermediate-result, api reference, javascript, js
 needAutoGenerateSidebar: true

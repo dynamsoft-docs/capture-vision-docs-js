@@ -23,8 +23,8 @@ This class defines common functionality in the Core module.
 | `static` [engineResourcePaths](./core-module-class.md#engineresourcepaths) | Configures the paths where the .wasm files and other necessary resources for modules are located. |
 | `static` [wasmLoadOptions](./core-module-class.md#wasmloadoptions)         | Configures the type of WebAssembly (.wasm) files to load.                                         |
 | `static` [getVersion()](./core-module-class.md#getversion)                 | Returns the version of the Core module.                                                           |
-| `static` [isModuleLoaded()](./core-module-class.md#ismoduleloaded)         | Returns whether the WebAssembly (.wasm) file for the specified module is successfully loaded.     |
-| `static` [loadWasm()](./core-module-class.md#loadwasm)                     | Initiates the loading process for the .wasm file(s) corresponding to the specified module(s).     |
+| `static` [isModuleLoaded()](./core-module-class.md#ismoduleloaded)         | Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.                          |
+| `static` [loadWasm()](./core-module-class.md#loadwasm)                     | Initiates the loading process for the .wasm file(s).                                            |
 
 ## ImageSourceAdapter Class
 

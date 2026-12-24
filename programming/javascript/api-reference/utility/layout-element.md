@@ -29,4 +29,4 @@ The origin of this element, of type `EnumLayoutElementSource`.
 
 **Remarks**
 
-New added in CaptureVisionBundle version 3.6.2000 & BarcodeReaderBundle version 11.6.2000.
+Added in CaptureVisionBundle version 3.6.2000 & BarcodeReaderBundle version 11.6.2000.

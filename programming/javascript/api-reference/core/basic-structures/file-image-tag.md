@@ -23,6 +23,7 @@ interface FileImageTag extends ImageTag {
 |----------------------|-------------|
 | [filePath](#filepath) | *string* |
 | [pageNumber](#pagenumber) | *number* |
+| [totalPages](#totalpages) | *number* |
 
 ## filePath
 

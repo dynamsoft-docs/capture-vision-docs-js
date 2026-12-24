@@ -12,7 +12,7 @@ codeAutoHeight: true
 
 # Enumeration FilterType
 
-`FilterType` categorizes the type of pre-build filters to filter images.
+`FilterType` categorizes the type of pre-built filters to filter images.
 
 <div class="sample-code-prefix template2"></div>
    >- JavaScript

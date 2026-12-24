@@ -225,7 +225,7 @@ addResultReceiver(receiver: CapturedResultReceiver): Promise<void>;
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 
@@ -244,7 +244,7 @@ await router.addResultReceiver(resultReceiver);
 
 **Remarks**
 
-This method was updated to an asynchronous method in in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4.2000.
+This method was updated to an asynchronous method in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4.2000.
 
 ## removeResultReceiver
 
@@ -262,7 +262,7 @@ removeResultReceiver(receiver: CapturedResultReceiver): Promise<void>;
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 
@@ -283,7 +283,7 @@ await router.removeResultReceiver(resultReceiver);
 
 **Remarks**
 
-This method was updated to an asynchronous method in in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4.2000.
+This method was updated to an asynchronous method in CaptureVisionBundle version 3.4.2000 & BarcodeReaderBundle version 11.4.2000.
 
 ## removeAllResultReceivers
 
@@ -301,7 +301,7 @@ None.
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 

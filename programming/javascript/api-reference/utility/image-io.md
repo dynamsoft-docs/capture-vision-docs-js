@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # ImageIO
 
-The `ImageIO` class provides APIs for images reading and saving.
+The `ImageIO` class provides APIs for reading and saving images.
 
 | Name                                | Description                                                    |
 | ----------------------------------- | -------------------------------------------------------------- |

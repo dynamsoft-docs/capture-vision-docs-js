@@ -60,7 +60,7 @@ None.
 
 **Return value**
 
-A promise that resolves when the resources have been successfully released.
+None.
 
 **Code snippet**
 

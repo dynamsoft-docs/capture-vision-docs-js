@@ -2,7 +2,7 @@
 layout: default-layout
 title: PresetTemplate - Dynamsoft Vision Router Enumerations
 description: The enumeration PresetTemplate of Dynamsoft Vision Router describes the preset template.
-keywords: Capture state
+keywords: Preset template
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true

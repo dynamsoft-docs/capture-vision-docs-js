@@ -86,7 +86,7 @@ outputSettings(templateName: string, includeDefaultValues?: boolean): Promise<st
 
 `templateName`: specifies a `CaptureVisionTemplate` by its name. If passed "*", the returned object will contain all templates.
 
-`includeDefaultValues` (optional): Boolean that specifies whether to include default values the output. Default to False.
+`includeDefaultValues` (optional): Boolean that specifies whether to include default values in the output. Defaults to false.
 
 **Return value**
 
@@ -116,9 +116,9 @@ outputSettingsToFile(templateName: string, fileName: string, download?: boolean,
 
 `fileName`: specifies the name of the file.
 
-`download` (optional): boolean that specifies whether to initiates a JSON file download.
+`download` (optional): boolean that specifies whether to initiate a JSON file download.
 
-`includeDefaultValues` (optional): Boolean that specifies whether to include default values the output. Default to False.
+`includeDefaultValues` (optional): Boolean that specifies whether to include default values in the output. Defaults to false.
 
 **Return value**
 
@@ -171,7 +171,7 @@ getTemplateNames(): Promise<Array<string>>;;
 
 **Return Value**
 
-A promise that resolves with an array of string, which represents the names of currently available templates
+A promise that resolves with an array of strings, which represents the names of the currently available templates.
 
 **Code snippet**
 

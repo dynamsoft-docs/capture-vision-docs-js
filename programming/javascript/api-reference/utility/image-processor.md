@@ -15,7 +15,7 @@ The `ImageProcessor` class provides APIs for processing images.
 | Name                                              | Description                                                                        |
 | ------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | `static` [cropImage()](#cropimage)                         |  Crops an image using a rectangle.                                |
-| `static` [cropAndDeskewImage()](#cropanddeskewimage)       |  Crops and deskew an image using a quadrilateral.                                |
+| `static` [cropAndDeskewImage()](#cropanddeskewimage)       |  Crops and deskews an image using a quadrilateral.                                |
 | `static` [adjustBrightness()](#adjustbrightness)           |  Adjusts the brightness of the image.                                              |
 | `static` [adjustContrast()](#adjustcontrast)               |  Adjusts the contrast of the image.                                                |
 | `static` [filterImage()](#filterimage)                     |  Applies a specified image filter to an input image.                               |

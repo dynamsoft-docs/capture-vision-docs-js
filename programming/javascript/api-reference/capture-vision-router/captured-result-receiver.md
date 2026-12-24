@@ -67,7 +67,7 @@ onOriginalImageResultReceived(result: OriginalImageResultItem): void;
 
 ## onDecodedBarcodesReceived
 
-Event triggered when decoded barcodes are available. This event is used to handle barcodes that have been successfully decoded by Dynamsoft Barcode Reader
+Event triggered when decoded barcodes are available. This event is used to handle barcodes that have been successfully decoded by Dynamsoft Barcode Reader.
 
 ```typescript
 onDecodedBarcodesReceived(result: DecodedBarcodesResult): void;
@@ -93,11 +93,13 @@ onRecognizedTextLinesReceived(result: RecognizedTextLinesResult): void;
 
 `result`: The recognized text lines result, an instance of `RecognizedTextLinesResult`.
 
+**See Also**
+
 [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/web/programming/javascript/api-reference/interfaces/recognized-textlines-result.html)
 
 ## onProcessedDocumentResultReceived
 
-Event triggered when processed documents are available, occurring each time an image finishes its processing. This event is used to handle the results from document normalizer task, including DetectedQuadItem、DeskewedImageItem、EnhancedImageItem.
+Event triggered when processed documents are available, occurring each time an image finishes its processing. This event is used to handle the results from the document normalizer task, including DetectedQuadResultItem, DeskewedImageResultItem, and EnhancedImageResultItem.
 
 ```typescript
 onProcessedDocumentResultReceived(result: ProcessedDocumentResult): void;

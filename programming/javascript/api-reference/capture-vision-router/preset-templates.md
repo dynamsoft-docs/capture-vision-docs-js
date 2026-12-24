@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # Preset CaptureVisionTemplates
 
-The following shows the preset CaptureVisionTemplates
+The following shows the preset CaptureVisionTemplates.
 
 | Template Name                           | Function Description                                                             | Available with                 |
 | --------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------ |

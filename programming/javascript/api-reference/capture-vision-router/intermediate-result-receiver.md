@@ -83,10 +83,10 @@ class IntermediateResultReceiver {
 | [onScaledBarcodeImageUnitReceived()](#onscaledbarcodeimageunitreceived)                           | Event triggered when a scaled-up barcode image unit is received.            |
 | [onDeformationResistedBarcodeImageUnitReceived()](#ondeformationresistedbarcodeimageunitreceived) | Event triggered when a deformation-resisted barcode image unit is received. |
 | [onComplementedBarcodeImageUnitReceived()](#oncomplementedbarcodeimageunitreceived)               | Event triggered when a complemented barcode image unit is received.         |
-| [OnRawTextLinesUnitReceived()](#onrawtextlinesunitreceived)                                       | Event triggered when a raw text line unit is received.                      |
+| [onRawTextLinesUnitReceived()](#onrawtextlinesunitreceived)                                       | Event triggered when a raw text line unit is received.                      |
 | [onLogicLinesUnitReceived()](#onlogiclinesunitreceived)                                           | Event triggered when a logic line unit is received.                         |
 | [onEnhancedImageReceived()](#onenhancedimagereceived)                                             | Event triggered when enhanced image is received.                          |
-| [OnTargetROIResultsReceived()](#ontargetroiresultsreceived)                                       | Event triggered when all tasks for the target ROI are completed and the results are deduplicated.         |
+| [onTargetROIResultsReceived()](#ontargetroiresultsreceived)                                       | Event triggered when all tasks for the target ROI are completed and the results are deduplicated.         |
 
 ## getObservationParameters
 
@@ -302,7 +302,7 @@ onScaledColourImageUnitReceived?(result: ScaledColourImageUnit, info: Intermedia
 
 **See Also**
 
-[ScaledDownColourImageUnit](../core/intermediate-results/scaled-colour-image-unit.md)
+[ScaledColourImageUnit](../core/intermediate-results/scaled-colour-image-unit.md)
 
 [IntermediateResultExtraInfo](../core/intermediate-results/intermediate-result-extra-info.md)
 
@@ -642,7 +642,7 @@ onScaledBarcodeImageUnitReceived?(result: ScaledBarcodeImageUnit, info: Intermed
 
 **See Also**
 
-[ScaledUpBarcodeImageUnit](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/interfaces/scaled-barcode-image-unit.html)
+[ScaledBarcodeImageUnit](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/interfaces/scaled-barcode-image-unit.html)
 
 [IntermediateResultExtraInfo](../core/intermediate-results/intermediate-result-extra-info.md)
 

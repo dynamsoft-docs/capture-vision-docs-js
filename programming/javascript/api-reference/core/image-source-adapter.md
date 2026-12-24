@@ -118,7 +118,7 @@ None.
 
 **Return value**
 
-A promise that resolves with an instance of `DSImageData`.
+An instance of `DSImageData`.
 
 ## getImageCount
 

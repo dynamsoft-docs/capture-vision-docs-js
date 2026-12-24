@@ -24,15 +24,15 @@ This class defines common functionality in the Utility module. At present, it ha
 
 ## ImageDrawer Class
 
-The `ImageDrawer` class provides APIs for  for drawing shapes on images.
+The `ImageDrawer` class provides APIs for drawing shapes on images.
 
 | Name                                           | Description                                            |
 | ---------------------------------------------- | ------------------------------------------------------ |
-| [drawOnImage()](./image-drawer.md#drawonimage) | Draws various shapes on an image, and save it in PNG format. |
+| [drawOnImage()](./image-drawer.md#drawonimage) | Draws various shapes on an image, and saves it in PNG format. |
 
 ## ImageIO Class
 
-The `ImageIO` class provides APIs for images reading and saving.
+The `ImageIO` class provides APIs for reading and saving images.
 
 | Name                                        | Description                                            |
 | ------------------------------------------- | ------------------------------------------------------ |
@@ -47,7 +47,7 @@ The `ImageProcessor` class provides APIs for processing images.
 
 | Name                                        | Description                                            |
 | ------------------------------------------- | ------------------------------------------------------ |
-| [cropImage()](./image-processor.md#cropimage)                         |  Crops an image using a rectangle or quadrilateral.                                |
+| [cropImage()](./image-processor.md#cropimage)                         |  Crops an image using a rectangle.                                              |
 | [adjustBrightness()](./image-processor.md#adjustbrightness)           |  Adjusts the brightness of the image.                                              |
 | [adjustContrast()](./image-processor.md#adjustcontrast)               |  Adjusts the contrast of the image.                                                |
 | [filterImage()](./image-processor.md#filterimage)                     |  Applies a specified image filter to an input image.                               |
@@ -69,8 +69,8 @@ The `MultiFrameResultCrossFilter` class provides APIs to configure the filtering
 | [isResultDeduplicationEnabled()](./multi-frame-result-cross-filter.md#isresultdeduplicationenabled)         | Checks if deduplication is active for a given result item type.                              |
 | [setDuplicateForgetTime()](./multi-frame-result-cross-filter.md#setduplicateforgettime)                     | Sets the interval during which duplicates are disregarded for specific result item types.    |
 | [getDuplicateForgetTime()](./multi-frame-result-cross-filter.md#getduplicateforgettime)                     | Retrieves the interval during which duplicates are disregarded for a given result item type. |
-| [setMaxOverlappingFrames()](./multi-frame-result-cross-filter.md#setmaxoverlappingframes)                   | Set the maximum overlapping frames count for a given result item type.                       |
-| [getMaxOverlappingFrames()](./multi-frame-result-cross-filter.md#getmaxoverlappingframes)                   | Get the maximum overlapping frames count for a given result item type.                       |
+| [setMaxOverlappingFrames()](./multi-frame-result-cross-filter.md#setmaxoverlappingframes)                   | Sets the maximum overlapping frames count for a given result item type.                       |
+| [getMaxOverlappingFrames()](./multi-frame-result-cross-filter.md#getmaxoverlappingframes)                   | Gets the maximum overlapping frames count for a given result item type.                       |
 
 ## LayoutAnalyzer Class
 

@@ -85,4 +85,4 @@ A promise that resolves to an array of [CapturedResult](./interfaces/captured-re
 
 **Remarks**
 
-New added in CaptureVisionBundle version 3.6.2000 & BarcodeReaderBundle version 11.6.2000.
+Added in CaptureVisionBundle version 3.6.2000 & BarcodeReaderBundle version 11.6.2000.

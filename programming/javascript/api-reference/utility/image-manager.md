@@ -15,7 +15,7 @@ The `ImageManager` class provides APIs for managing images.
 | Name                        | Description                                                    |
 | --------------------------- | -------------------------------------------------------------- |
 | [saveToFile()](#savetofile) | Saves the specified image in either PNG or JPG format.         |
-| [drawOnImage()](#drawonimage) | Draws various shapes on an image, and save it in PNG format. |
+| [drawOnImage()](#drawonimage) | Draws various shapes on an image, and saves it in PNG format. |
 
 ### saveToFile
 
@@ -41,7 +41,7 @@ A Promise that resolves with the saved File object.
 
 ### drawOnImage
 
-This method draws various shapes on an image, and save it in PNG format.
+This method draws various shapes on an image, and saves it in PNG format.
 
 ```typescript
 drawOnimage(image: Blob | string,

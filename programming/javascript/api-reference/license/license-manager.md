@@ -50,7 +50,7 @@ static initLicense(license: string, options?: {executeNow: boolean} | boolean): 
 
 * When `options` is undefined or false, this signature of `initLicense` passes the license key to the application for initialization at a later stage. It doesn't provide immediate feedback and is suitable for scenarios where immediate confirmation of license initialization is not required.
 
-* When `options` is set to `{executeNow: true}`, this returns a promise that resolves when the operation finishes. It does not provide any value upon resolution. Please note that it may raise up license related exceptions.
+* When `options` is set to `{executeNow: true}`, the promise resolves when the operation finishes. It does not provide any value upon resolution. Please note that it may raise license-related exceptions.
 
 **Code snippet**
 

@@ -39,4 +39,4 @@ Height of the source image in pixels. `0` means no boundary check.
 
 **Remarks**
 
-New added in CaptureVisionBundle version 3.6.2000 & BarcodeReaderBundle version 11.6.2000.
+Added in CaptureVisionBundle version 3.6.2000 & BarcodeReaderBundle version 11.6.2000.

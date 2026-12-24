@@ -10,18 +10,18 @@ noTitleIndex: true
 
 # IntermediateResultManager
 
-The `IntermediateResultManager` class is responsible for handling intermediate results obtained during the process of an image. It offers methods to both register and deregister receivers of these intermediate results, as well as to retrieve the original image data.
+The `IntermediateResultManager` class is responsible for handling intermediate results obtained during the processing of an image. It offers methods to both register and deregister receivers of these intermediate results, as well as to retrieve the original image data.
 
 | Name                                            | Description                                                                         |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [addResultReceiver()](#addresultreceiver)       | Adds a `IntermediateResultReceiver` object as the receiver of intermediate results. |
+| [addResultReceiver()](#addresultreceiver)       | Adds an `IntermediateResultReceiver` object as the receiver of intermediate results. |
 | [removeResultReceiver()](#removeresultreceiver) | Removes the specified `IntermediateResultReceiver` object.                          |
 | [removeAllResultReceivers()](#removeallresultreceivers) | Removes all `CapturedResultReceiver` objects.                             |
 | [getOriginalImage()](#getoriginalimage)         | Retrieves the original image data.                                                  |
 
 ## addResultReceiver
 
-Adds a `IntermediateResultReceiver` object as the receiver of intermediate results.
+Adds an `IntermediateResultReceiver` object as the receiver of intermediate results.
 
 **Syntax**
 
@@ -35,7 +35,7 @@ addResultReceiver(receiver: IntermediateResultReceiver): Promise<void>;
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 
@@ -69,7 +69,7 @@ removeResultReceiver(receiver: IntermediateResultReceiver): Promise<void>;
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 
@@ -105,7 +105,7 @@ None.
 
 **Return Value**
 
-None.
+A promise that resolves when the operation has successfully completed. It does not provide any value upon resolution.
 
 **Code snippet**
 

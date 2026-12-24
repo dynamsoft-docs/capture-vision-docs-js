@@ -18,8 +18,8 @@ The CoreModule class defines common functionality in the Core module.
 | `static` [engineResourcePaths](#engineresourcepaths)                   | Configures the paths where the .wasm files and other necessary resources for modules are located. |
 | `static` [wasmLoadOptions](#wasmloadoptions)                           | Configures the type of WebAssembly (.wasm) files to load.                                         |
 | `static` [getVersion()](#getversion)                                   | Returns the version of the Core module.                                                           |
-| `static` [isModuleLoaded()](#ismoduleloaded)                           | Returns whether the WebAssembly (.wasm) file for the specified module is successfully loaded.     |
-| `static` [loadWasm()](#loadwasm)                                       | Initiates the loading process for the .wasm file(s) corresponding to the specified module(s).     |
+| `static` [isModuleLoaded()](#ismoduleloaded)                           | Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.                          |
+| `static` [loadWasm()](#loadwasm)                                       | Initiates the loading process for the .wasm file(s).                                            |
 | `static` [onWasmLoadProgressChanged()](#onwasmloadprogresschanged)     | An event that fires during the loading of a WebAssembly module (.wasm).                           |
 
 <!-- 
@@ -193,7 +193,7 @@ console.log(version);
 
 ## isModuleLoaded
 
-Returns whether the WebAssembly (.wasm) file for the specified module is successfully loaded.
+Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.
 
 ```typescript
 static isModuleLoaded(moduleName: string): boolean;
@@ -205,7 +205,7 @@ static isModuleLoaded(moduleName: string): boolean;
 
 **Return Value**
 
-Boolean indicating whether the .wasm file for the specified module is loaded.
+Boolean indicating whether the .wasm file(s) are loaded.
 
 **Code snippet**
 
@@ -229,7 +229,7 @@ None.
 
 **Return Value**
 
-A promise that resolves when the resources have been successfully released. It does not provide any value upon resolution.
+A promise that resolves when the resources have been successfully loaded. It does not provide any value upon resolution.
 
 **Code snippet**
 
