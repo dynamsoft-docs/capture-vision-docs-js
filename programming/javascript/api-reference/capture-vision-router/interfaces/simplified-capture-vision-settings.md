@@ -2,7 +2,7 @@
 layout: default-layout
 title: Interface SimplifiedCaptureVisionSettings - Dynamsoft CaptureVisionRouter Module JS Edition API Reference
 description: This page introduces the SimplifiedCaptureVisionSettings interface in Dynamsoft CaptureVisionRouter Module JS Edition.
-keywords: capture vision, router, Intermediate-result, api reference, javascript, js
+keywords: capture vision, router, simplified capture vision settings, api reference, javascript, js
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true

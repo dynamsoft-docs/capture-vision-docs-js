@@ -2,7 +2,7 @@
 layout: default-layout
 title: class ImageDrawer - Dynamsoft Utility Module JS Edition API Reference
 description: This page shows the JS edition of the class ImageDrawer in Dynamsoft Utility Module.
-keywords: image manager, JS
+keywords: image drawer, JS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
