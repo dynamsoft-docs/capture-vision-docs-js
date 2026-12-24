@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Release Notes index - Dynamsoft Capture Vision Bundle JavaScript Edition
-description: The index of release notes - Dynamsoft Capture Vision BundleJavaScript Edition.
+description: The index of release notes - Dynamsoft Capture Vision Bundle JavaScript Edition.
 keywords: release notes, index, JavaScript
 needAutoGenerateSidebar: true
 noTitleIndex: true
