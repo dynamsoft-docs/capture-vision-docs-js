@@ -10,12 +10,13 @@ noTitleIndex: true
 
 # FileImageTag
 
-The `FileImageTag` interface defines a structure that contains extra information about an image that is loaded from a file. It inherits from the [ImageTag](./image-tag.md) interface with two added attributes: `filePath` and `pageNumber`.
+The `FileImageTag` interface defines a structure that contains extra information about an image that is loaded from a file. It inherits from the [ImageTag](./image-tag.md) interface with three added attributes: `filePath`, `pageNumber`, and `totalPages`.
 
 ```typescript
 interface FileImageTag extends ImageTag {
     filePath: string;
     pageNumber: number;
+    totalPages: number;
 }
 ```
 
@@ -39,4 +40,12 @@ Gets the page number of the image tag.
 
 ```typescript
 pageNumber: number;
+```
+
+## totalPages
+
+Gets the total number of pages in the file.
+
+```typescript
+totalPages: number;
 ```

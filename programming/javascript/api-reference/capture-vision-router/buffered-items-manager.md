@@ -25,7 +25,7 @@ Gets the maximum number of buffered items.
 **Syntax**
 
 ```typescript
-getMaxBufferedItems(): number;
+getMaxBufferedItems(): Promise<number>;
 ```
 
 **Parameters**
@@ -41,7 +41,7 @@ A promise that resolves with the maximum number of buffered items.
 ```javascript
 router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const BufferedItemsManager = router.getBufferedItemsManager();
-const MaxBufferedItemsCount = BufferedItemsManager.getMaxBufferedItems();
+const MaxBufferedItemsCount = await BufferedItemsManager.getMaxBufferedItems();
 console.log(MaxBufferedItemsCount);
 ```
 
@@ -52,7 +52,7 @@ Sets the maximum number of buffered items.
 **Syntax**
 
 ```typescript
-setMaxBufferedItems(count: number): void;
+setMaxBufferedItems(count: number): Promise<void>;
 ```
 
 **Parameters**
@@ -69,7 +69,7 @@ A promise that resolves when the operation has successfully completed. It does n
 router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const BufferedItemsManager = router.getBufferedItemsManager();
 //set MaxBufferedItems count to 5
-BufferedItemsManager.setMaxBufferedItems(5);
+await BufferedItemsManager.setMaxBufferedItems(5);
 ```
 
 ### getBufferedCharacterItemSet
@@ -77,7 +77,7 @@ BufferedItemsManager.setMaxBufferedItems(5);
 Gets the buffered character items.
 
 ```typescript
-getBufferedCharacterItemSet(): DLR.BufferedCharacterItemSet
+getBufferedCharacterItemSet(): Promise<DLR.BufferedCharacterItemSet>;
 ```
 
 **Parameters**

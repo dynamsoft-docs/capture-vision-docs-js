@@ -84,7 +84,7 @@ Returns the current image source.
 **Code snippet**
 
 ```javascript
-const imageSource = CaptureVisionRouter.getInput();
+const imageSource = router.getInput();
 ```
 
 <!--
@@ -292,7 +292,7 @@ Removes all `CapturedResultReceiver` objects.
 **Syntax**
 
 ```typescript
-removeAllResultReceivers(): void;
+removeAllResultReceivers(): Promise<void>;
 ```
 
 **Parameters**
@@ -313,7 +313,7 @@ const receiver2 = new Dynamsoft.CVR.CapturedResultReceiver();
 await router.addResultReceiver(receiver1);
 await router.addResultReceiver(receiver2);
 // ...
-router.removeAllResultReceivers();
+await router.removeAllResultReceivers();
 ```
 
 **See also**
@@ -363,7 +363,7 @@ Removes the specified `MultiFrameResultCrossFilter` object.
 **Syntax**
 
 ```typescript
-removeResultFilter(filter: MultiFrameResultCrossFilter): : Promise<void>;
+removeResultFilter(filter: MultiFrameResultCrossFilter): Promise<void>;
 ```
 
 **Parameters**

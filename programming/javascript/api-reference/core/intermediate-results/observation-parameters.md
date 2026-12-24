@@ -14,12 +14,12 @@ The `ObservationParameters` interface is used to set filter conditions for the `
 
 ```typescript
 interface ObservationParameters {
-    getObservedResultUnitTypes(): BigInt;
-    setObservedResultUnitTypes(types: BigInt): void;
+    getObservedResultUnitTypes(): bigint;
+    setObservedResultUnitTypes(types: bigint): void;
     isResultUnitTypeObserved(type: EnumIntermediateResultUnitType): boolean;
-    addObservedTask(taskName): void;
+    addObservedTask(taskName: string): void;
     removeObservedTask(taskName: string): void;
-    isTaskObserved(ctaskName: string): boolean;
+    isTaskObserved(taskName: string): boolean;
 }
 ```
 <!--
@@ -38,7 +38,7 @@ interface ObservationParameters {
 Gets the types of intermediate result units that have been observed.
 
 ```typescript
-getObservedResultUnitTypes(): BigInt;
+getObservedResultUnitTypes(): bigint;
 ```
 
 **Return value**
@@ -50,7 +50,7 @@ The observed types of intermediate result units.
 Sets the types of intermediate result units that have been observed.
 
 ```typescript
-setObservedResultUnitTypes(types: BigInt): void;
+setObservedResultUnitTypes(types: bigint): void;
 ```
 
 **Parameters**
@@ -74,7 +74,7 @@ Returns a boolean value indicating whether the specified result unit type was ob
 Adds an observed task name to be notified when relevant results are available.
 
 ```typescript
-addObservedTask(taskName): void;
+addObservedTask(taskName: string): void;
 ```
 
 **Parameters**

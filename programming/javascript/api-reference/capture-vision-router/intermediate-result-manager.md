@@ -16,7 +16,7 @@ The `IntermediateResultManager` class is responsible for handling intermediate r
 | ----------------------------------------------- | ----------------------------------------------------------------------------------- |
 | [addResultReceiver()](#addresultreceiver)       | Adds an `IntermediateResultReceiver` object as the receiver of intermediate results. |
 | [removeResultReceiver()](#removeresultreceiver) | Removes the specified `IntermediateResultReceiver` object.                          |
-| [removeAllResultReceivers()](#removeallresultreceivers) | Removes all `CapturedResultReceiver` objects.                             |
+| [removeAllResultReceivers()](#removeallresultreceivers) | Removes all `IntermediateResultReceiver` objects.                             |
 | [getOriginalImage()](#getoriginalimage)         | Retrieves the original image data.                                                  |
 
 ## addResultReceiver
@@ -91,7 +91,7 @@ await intermediateResultManager.removeResultReceiver(intermediateResultReceiver)
 
 ## removeAllResultReceivers
 
-Removes all `CapturedResultReceiver` objects.
+Removes all `IntermediateResultReceiver` objects.
 
 **Syntax**
 
@@ -111,13 +111,14 @@ A promise that resolves when the operation has successfully completed. It does n
 
 ```javascript
 router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
-const receiver1 = new Dynamsoft.CVR.CapturedResultReceiver();
-const receiver2 = new Dynamsoft.CVR.CapturedResultReceiver();
+const receiver1 = new Dynamsoft.CVR.IntermediateResultReceiver();
+const receiver2 = new Dynamsoft.CVR.IntermediateResultReceiver();
+const intermediateResultManager = router.getIntermediateResultManager();
 // ...
-await router.addResultReceiver(receiver1);
-await router.addResultReceiver(receiver2);
+await intermediateResultManager.addResultReceiver(receiver1);
+await intermediateResultManager.addResultReceiver(receiver2);
 // ...
-await router.removeAllResultReceivers();
+await intermediateResultManager.removeAllResultReceivers();
 ```
 
 **See also**

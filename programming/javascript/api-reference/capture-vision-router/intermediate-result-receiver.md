@@ -40,14 +40,14 @@ class IntermediateResultReceiver {
     onLongLinesUnitReceived?(result: LongLinesUnit, info: IntermediateResultExtraInfo): void;
     onCornersUnitReceived?(result: CornersUnit, info: IntermediateResultExtraInfo): void;
     onCandidateQuadEdgesUnitReceived?(result: CandidateQuadEdgesUnit, info: IntermediateResultExtraInfo): void;
-    onCandidateBarcodeZonesUnitReceived?(result: LocalizedBarcodesUnit, info: IntermediateResultExtraInfo): void;
-    onScaledBarcodeImageUnitReceived?(result: ScaledUpBarcodeImageUnit, info: IntermediateResultExtraInfo): void;
+    onCandidateBarcodeZonesUnitReceived?(result: CandidateBarcodeZonesUnit, info: IntermediateResultExtraInfo): void;
+    onScaledBarcodeImageUnitReceived?(result: ScaledBarcodeImageUnit, info: IntermediateResultExtraInfo): void;
     onDeformationResistedBarcodeImageUnitReceived?(result: DeformationResistedBarcodeImageUnit, info: IntermediateResultExtraInfo): void;
     onComplementedBarcodeImageUnitReceived?(result: ComplementedBarcodeImageUnit, info: IntermediateResultExtraInfo): void;
-    OnRawTextLinesUnitReceived?(result: RawTextLinesUnit, info: IntermediateResultExtraInfo): void;
+    onRawTextLinesUnitReceived?(result: RawTextLinesUnit, info: IntermediateResultExtraInfo): void;
     onLogicLinesUnitReceived?(result: LogicLinesUnit, info: IntermediateResultExtraInfo): void;
     onEnhancedImageReceived?(result: EnhancedImageUnit, info: IntermediateResultExtraInfo): void;
-    OnTargetROIResultsReceived?(result: IntermediateResultUnit, info: IntermediateResultExtraInfo): void;
+    onTargetROIResultsReceived?(result: IntermediateResultUnit, info: IntermediateResultExtraInfo): void;
 }
 ```
 
@@ -686,12 +686,12 @@ onComplementedBarcodeImageUnitReceived?(result: ComplementedBarcodeImageUnit, in
 
 [IntermediateResultExtraInfo](../core/intermediate-results/intermediate-result-extra-info.md)
 
-## OnRawTextLinesUnitReceived
+## onRawTextLinesUnitReceived
 
 Called when a raw text line unit is received.
 
 ```typescript
-OnRawTextLinesUnitReceived?(result: RawTextLinesUnit, info: IntermediateResultExtraInfo): void;
+onRawTextLinesUnitReceived?(result: RawTextLinesUnit, info: IntermediateResultExtraInfo): void;
 ```
 
 **Parameters**
@@ -746,12 +746,12 @@ onEnhancedImageReceived?(result: EnhancedImageUnit, info: IntermediateResultExtr
 
 [IntermediateResultExtraInfo](../core/intermediate-results/intermediate-result-extra-info.md)
 
-## OnTargetROIResultsReceived
+## onTargetROIResultsReceived
 
 Called when all tasks for the target ROI are completed and the results are deduplicated.
 
 ```typescript
-OnTargetROIResultsReceived?(result: IntermediateResultUnit, info: IntermediateResultExtraInfo): void;
+onTargetROIResultsReceived?(result: IntermediateResultUnit, info: IntermediateResultExtraInfo): void;
 ```
 
 **Parameters**

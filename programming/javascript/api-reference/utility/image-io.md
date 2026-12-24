@@ -28,7 +28,7 @@ This method saves an image in either PNG or JPG format. The desired file format 
 > Should the specified file format be omitted or unsupported, the data will default to being exported in PNG format.
 
 ```typescript
-saveToFile(image: Core.DSImageData, name: string, download?: boolean): Promise<File>;
+static saveToFile(image: Core.DSImageData, name: string, download?: boolean): Promise<File>;
 ```
 
 **Parameters**
@@ -82,7 +82,7 @@ A promise that resolves with a numeric ID. Pass this ID to [`readFromMemory()`](
 Reads image data from memory using the specified ID.
 
 ```typescript
-readFromMemory(id: number) : Promise<Core.DSImageData>;
+static readFromMemory(id: number) : Promise<Core.DSImageData>;
 ```
 
 **Parameters**
@@ -98,7 +98,7 @@ A Promise that resolves to the `DSImageData` object.
 This method saves an image to a Base64-encoded string. The desired file format is inferred from the 'format' parameter. Should the specified file format be omitted or unsupported, the data will default to being exported in PNG format.
 
 ```typescript
-saveToBase64String(image: Blob | DSImageData, fileFormat: string): Promise<string>;
+static saveToBase64String(image: Blob | DSImageData, fileFormat: string): Promise<string>;
 ```
 
 **Parameters**
@@ -116,7 +116,7 @@ A promise that resolves with a Base64-encoded string representing the image.
 This method reads an image from a Base64-encoded string. The image format is automatically detected based on the content of the string.
 
 ```typescript
-readFromBase64String(base64String: string): Promise<Core.DSImageData>;
+static readFromBase64String(base64String: string): Promise<Core.DSImageData>;
 ```
 
 **Parameters**

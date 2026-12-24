@@ -35,11 +35,11 @@ interface CapturedResult extends CapturedResultBase{
 
 An array of [CapturedResultItem]({{ site.dcvb_js_api }}core/basic-structures/captured-result-item.html) objects representing the captured result items.
 
-## barcodeResultItems
+## decodedBarcodesResult
 
 A [DecodedBarcodesResult]({{ site.dbr_js_api }}interfaces/decoded-barcodes-result.html) object representing the decoded barcodes.
 
-## textLineResultItems
+## recognizedTextLinesResult
 
 A [RecognizedTextLinesResult]({{ site.dlr_js_api }}interfaces/recognized-textlines-result.html) object representing the recognized text lines.
 
@@ -47,6 +47,6 @@ A [RecognizedTextLinesResult]({{ site.dlr_js_api }}interfaces/recognized-textlin
 
 A [ProcessedDocumentResult]({{ site.ddn_js_api }}interfaces/processed-document-result.html) object that holds the detected quadrilaterals, the deskewed images, and the enhanced images in `detectedQuadResultItems`, `deskewedImageResultItems`, and `enhancedImageResultItems`.
 
-## parsedResultItems
+## parsedResult
 
 A [ParsedResult]({{ site.dcp_js_api }}interfaces/parsed-result.html) object representing the parsed results.

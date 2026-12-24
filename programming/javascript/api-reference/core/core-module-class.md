@@ -32,7 +32,7 @@ The CoreModule class defines common functionality in the Core module.
 Detects and returns information about the current runtime environment.
 
 ```typescript
-detectEnvironment(): Promise<any>
+static detectEnvironment(): Promise<any>
 ```
 
 **Return Value**
@@ -196,12 +196,12 @@ console.log(version);
 Returns whether the WebAssembly (.wasm) file(s) are successfully loaded.
 
 ```typescript
-static isModuleLoaded(moduleName: string): boolean;
+static isModuleLoaded(): boolean;
 ```
 
 **Parameters**
 
-`moduleName`: specifies a module.
+None.
 
 **Return Value**
 
@@ -210,8 +210,8 @@ Boolean indicating whether the .wasm file(s) are loaded.
 **Code snippet**
 
 ```javascript
-if(Dynamsoft.Core.CoreModule.isModuleLoaded("cvr")){
-    console.log("cvr module is loaded!").
+if(Dynamsoft.Core.CoreModule.isModuleLoaded()){
+    console.log("The .wasm files are loaded!");
 }
 ```
 
@@ -262,7 +262,7 @@ None.
 **Code snippet**
 
 ```javascript
-Dynamsoft.Core.Coremodule.onWasmLoadProgressChanged = function(filePath, tag, progress) {
+Dynamsoft.Core.CoreModule.onWasmLoadProgressChanged = function(filePath, tag, progress) {
     console.log(`Status: ${tag} - File: ${filePath}`);
     if (tag === "in progress") {
         let percent = ((progress.loaded / progress.total) * 100).toFixed(1);

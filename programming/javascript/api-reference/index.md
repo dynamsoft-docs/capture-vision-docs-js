@@ -9,7 +9,7 @@ noTitleIndex: true
 breadcrumbText: API Reference
 ---
 
-# Dnamsoft Capture Vision JavaScript API Reference Index
+# Dynamsoft Capture Vision JavaScript API Reference Index
 
 ## [DynamsoftCaptureVisionRouter]({{ site.dcvb_js_api }}capture-vision-router/capture-vision-router-module.html)
 

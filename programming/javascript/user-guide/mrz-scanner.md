@@ -194,7 +194,7 @@ Dynamsoft.DLR.LabelRecognizerModule.loadRecognitionData("MRZ");
 
 > All these files are cached locally after being downloaded, so they load much faster on subsequent uses.
 
-#### Create an CaptureVisionRouter instance and initialize the settings
+#### Create a CaptureVisionRouter instance and initialize the settings
 
 The `Dynamsoft.CVR.CaptureVisionRouter.createInstance()` method creates a `CaptureVisionRouter` object, `cvRouter`, which controls the entire process. First, a [template file](https://github.com/Dynamsoft/mrz-scanner-javascript/blob/main/template.json) is loaded, where specific image processing workflows, such as "ReadPassport", "ReadId", and "ReadPassportAndId", are defined.
 

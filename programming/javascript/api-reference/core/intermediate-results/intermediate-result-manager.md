@@ -23,7 +23,7 @@ The `IntermediateResultManager` class manages intermediate results generated dur
 Adds an intermediate result receiver to the manager.
 
 ```typescript
-addResultReceiver(receiver: IntermediateResultReceiver): void;
+addResultReceiver(receiver: IntermediateResultReceiver): Promise<void>;
 ```
 
 **Parameters**
@@ -35,7 +35,7 @@ addResultReceiver(receiver: IntermediateResultReceiver): void;
 Removes an intermediate result receiver from the manager.
 
 ```typescript
-removeResultReceiver(receiver: IntermediateResultReceiver): void;
+removeResultReceiver(receiver: IntermediateResultReceiver): Promise<void>;
 ```
 
 **Parameters**
@@ -47,12 +47,12 @@ removeResultReceiver(receiver: IntermediateResultReceiver): void;
 Gets the original image data.
 
 ```typescript
-getOriginalImage(imageHashId: string): Promise<Core.DSImageData>;
+getOriginalImage(): Core.DSImageData;
 ```
 
 **Parameters**
 
-`imageHashId`: The hash id of the image to retrieve.
+None.
 
 **Return value**
 

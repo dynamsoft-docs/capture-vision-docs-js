@@ -28,7 +28,7 @@ The `ImageProcessor` class provides APIs for processing images.
 Crops an image using a rectangle.
 
 ```typescript
-cropImage(image: Blob | DSImageData, roi: DSRect): Promise<DSImageData>;
+static cropImage(image: Blob | DSImageData, roi: DSRect): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -46,7 +46,7 @@ A promise that resolves with the cropped image data.
 Crops and deskews an image using a quadrilateral.
 
 ```typescript
-cropAndDeskewImage(image: Blob | DSImageData, roi: Quadrilateral, dstWidth: number = 0, dstHeight: number = 0, padding: number = 0): Promise<DSImageData>;
+static cropAndDeskewImage(image: Blob | DSImageData, roi: Quadrilateral, dstWidth: number = 0, dstHeight: number = 0, padding: number = 0): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -70,7 +70,7 @@ A promise that resolves with the cropped and deskewed image data.
 Adjusts the brightness of the image.
 
 ```typescript
-adjustBrightness(image: Blob | DSImageData, brightness: number): Promise<DSImageData>;
+static adjustBrightness(image: Blob | DSImageData, brightness: number): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -88,7 +88,7 @@ A promise that resolves with the adjusted image data.
 Adjusts the contrast of the image.
 
 ```typescript
-adjustContrast(image: Blob | DSImageData, contrast: number): Promise<DSImageData>;
+static adjustContrast(image: Blob | DSImageData, contrast: number): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -106,7 +106,7 @@ A promise that resolves with the adjusted image data.
 Applies a specified image filter to an input image.
 
 ```typescript
-filterImage(image: Blob | DSImageData, filterType: EnumFilterType): Promise<DSImageData>;
+static filterImage(image: Blob | DSImageData, filterType: EnumFilterType): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -124,7 +124,7 @@ A promise that resolves with the filtered image data.
 Converts a colour image to grayscale.
 
 ```typescript
-convertToGray(image: Blob | DSImageData, R?: number, G?: number, B?: number): Promise<DSImageData>;
+static convertToGray(image: Blob | DSImageData, R?: number, G?: number, B?: number): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -146,7 +146,7 @@ A promise that resolves with the grayscale image data.
 Converts an image to a binary image using a global threshold.
 
 ```typescript
-convertToBinaryGlobal(image: Blob | DSImageData, threshold?: number, invert?: boolean): Promise<DSImageData>;
+static convertToBinaryGlobal(image: Blob | DSImageData, threshold?: number, invert?: boolean): Promise<DSImageData>;
 ```
 
 **Parameters**
@@ -166,7 +166,7 @@ A promise that resolves with the binary image data.
 Converts an image to a binary image using local (adaptive) binarization.
 
 ```typescript
-convertToBinaryLocal(image: Blob | DSImageData, blockSize?: number, compensation?: number, invert?: boolean): Promise<DSImageData>;
+static convertToBinaryLocal(image: Blob | DSImageData, blockSize?: number, compensation?: number, invert?: boolean): Promise<DSImageData>;
 ```
 
 **Parameters**

@@ -31,7 +31,7 @@ enum EnumPresetTemplate {
    */
   PT_RECOGNIZE_TEXT_LINES = "RecognizeTextLines_Default",
   /**
-   * @brief RIdentifies the edges of a document.
+   * @brief Identifies the edges of a document.
    */
   PT_DETECT_DOCUMENT_BOUNDARIES = "DetectDocumentBoundaries_Default",
   /**
@@ -68,25 +68,25 @@ enum EnumPresetTemplate {
    */
   PT_READ_BARCODES_BALANCE = "ReadBarcodes_Balance",
   /**
-  * @brief Represents a barcode reading mode for single barcode code detection.
+  * @brief Represents a barcode reading mode for single barcode detection.
   *
   * In this mode, the barcode reader will focus on detecting and decoding a single
-  * barcode code, ignoring any additional codes in the same image. It is efficient
+  * barcode, ignoring any additional codes in the same image. It is efficient
   * when the target image has only one barcode.
   */
   PT_READ_SINGLE_BARCODE = "ReadSingleBarcode",
   /**
-   * @brief Represents a barcode reading mode optimized for dense barcode codes.
+   * @brief Represents a barcode reading mode optimized for dense barcodes.
    *
-   * This mode is designed to handle dense or closely packed barcode codes where
+   * This mode is designed to handle dense or closely packed barcodes where
    * accuracy is paramount. It may operate slower than other modes but is suitable
    * for challenging scenarios where code density is high.
    */
   PT_READ_DENSE_BARCODES = "ReadDenseBarcodes",
   /**
-   * @brief Represents a barcode reading mode optimized for distant barcode codes.
+   * @brief Represents a barcode reading mode optimized for distant barcodes.
    *
-   * This mode is designed to scanning a barcode that is placed far from the device.
+   * This mode is designed to scan a barcode that is placed far from the device.
    */
   PT_READ_DISTANT_BARCODES = "ReadDistantBarcodes",
   /**

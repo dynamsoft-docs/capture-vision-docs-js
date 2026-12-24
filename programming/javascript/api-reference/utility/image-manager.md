@@ -44,7 +44,7 @@ A Promise that resolves with the saved File object.
 This method draws various shapes on an image, and saves it in PNG format.
 
 ```typescript
-drawOnimage(image: Blob | string,
+drawOnImage(image: Blob | string,
              drawingItem: Array<Core.Quadrilateral> | Core.Quadrilateral | Array<Core.LineSegment> | Core.LineSegment | Array<Core.Contour> | Core.Contour | Array<Core.Corner> | Core.Corner | Array<Core.Edge> | Core.Edge, 
              type: "quads" | "lines" | "contours" | "edges",
              color: number,

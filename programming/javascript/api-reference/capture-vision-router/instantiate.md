@@ -24,7 +24,7 @@ Initializes a new instance of the `CaptureVisionRouter` class.
 **Syntax**
 
 ```typescript
-createInstance(loadPresetTemplates?: boolean): Promise<CaptureVisionRouter>;
+static createInstance(loadPresetTemplates?: boolean): Promise<CaptureVisionRouter>;
 ```
 
 **Parameter**
@@ -51,7 +51,7 @@ Releases all resources used by the `CaptureVisionRouter` instance.
 **Syntax**
 
 ```typescript
-dispose(): Promise<void>;
+dispose(): void;
 ```
 
 **Parameter**

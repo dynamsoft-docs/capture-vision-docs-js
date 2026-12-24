@@ -43,7 +43,7 @@ onCapturedResultReceived(result: CapturedResult): void;
 
 **Parameters**
 
-The captured result, an instance of `CapturedResult`.
+`result`: The captured result, an instance of `CapturedResult`.
 
 **See Also**
 

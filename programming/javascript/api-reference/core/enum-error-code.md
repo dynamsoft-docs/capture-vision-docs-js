@@ -122,7 +122,7 @@ enum EnumErrorCode {
     /** The specified file path does not exist and could not be created. This error could be due to insufficient permissions, a read-only filesystem, or other environmental constraints preventing file creation. */
     EC_CREATE_FILE_FAILED = -10068,
     /** The input ImageData object contains invalid parameters. This could be due to incorrect data types, out-of-range values, or improperly formatted data being passed to a function expecting ImageData. */
-    EC_IMGAE_DATA_INVALID = -10069,
+    EC_IMAGE_DATA_INVALID = -10069,
     /** The size of the input image does not meet the requirements. */
     EC_IMAGE_SIZE_NOT_MATCH = -10070,
     /** The pixel format of the input image does not meet the requirements. */
@@ -147,6 +147,8 @@ enum EnumErrorCode {
     EC_RECT_INVALID = -10080,
     /** The template version is incompatible. Please use a compatible template.*/
     EC_TEMPLATE_VERSION_INCOMPATIBLE = -10081,
+    /** The portrait zone could not be located on the identity document. */
+    EC_PORTRAIT_ZONE_NOT_FOUND = -10082,
     /** Indicates no license is available or the license is not set. */
     EC_NO_LICENSE = -20000,
     /** The provided Handshake Code is invalid or does not match expected format. */
@@ -165,6 +167,8 @@ enum EnumErrorCode {
     EC_LICENSE_INIT_SEQUENCE_FAILED = -20009,
     /** Indicates the license in use is a trial version with limited functionality or usage time. */
     EC_TRIAL_LICENSE = -20010,
+    /** The license is not valid for the current version. */
+    EC_LICENSE_VERSION_NOT_MATCH = -20011,
     /** The system failed to reach the License Server, likely due to network connectivity issues. */
     EC_FAILED_TO_REACH_DLS = -20200,
     /** Online license validation failed due to network issues. Using cached license information for validation.*/

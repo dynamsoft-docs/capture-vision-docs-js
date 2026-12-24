@@ -43,7 +43,7 @@ let imageSourceStateListener = {
         console.log("Image Source State: ", state);
     }
 }
-router.
+router.addImageSourceStateListener(imageSourceStateListener);
 ```
 
 **See Also**

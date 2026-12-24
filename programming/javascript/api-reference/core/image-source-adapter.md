@@ -109,7 +109,7 @@ The current usage type for color channels in images.
 Returns a buffered image.
 
 ```typescript
-getImage(): Promise<DSImageData>;
+getImage(): DSImageData;
 ```
 
 **Parameters**

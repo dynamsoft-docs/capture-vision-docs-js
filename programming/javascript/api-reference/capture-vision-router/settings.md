@@ -28,7 +28,7 @@ Configures runtime settings using a provided JSON string, an object, or a URL po
 **Syntax**
 
 ```typescript
-initSettings(settings: string | object): Promise<any>;
+initSettings(settings: string | object): Promise<ErrorInfo>;
 ```
 
 **Parameters**
@@ -166,7 +166,7 @@ Retrieves the names of all the currently available templates.
 **Syntax**
 
 ```typescript
-getTemplateNames(): Promise<Array<string>>;;
+getTemplateNames(): Promise<Array<string>>;
 ```
 
 **Return Value**
@@ -187,7 +187,7 @@ Updates the specified `CaptureVisionTemplate` with an updated `SimplifiedCapture
 **Syntax**
 
 ```typescript
-updateSettings(templateName: string, settings: SimplifiedCaptureVisionSettings): Promise<any>;
+updateSettings(templateName: string, settings: SimplifiedCaptureVisionSettings): Promise<ErrorInfo>;
 ```
 
 **Parameters**
@@ -217,7 +217,7 @@ Restores all runtime settings to their original default values.
 **Syntax**
 
 ```typescript
-resetSettings(): Promise<any>;
+resetSettings(): Promise<ErrorInfo>;
 ```
 
 **Parameters**

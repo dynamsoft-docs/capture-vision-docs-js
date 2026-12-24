@@ -35,7 +35,7 @@ A promise which, upon resolution, yields a string corresponding to the device's 
 Initializes the license for the application using a license key. This function is overloaded, providing two different usages based on the provided parameters.
 
 ```typescript
-static initLicense(license: string, options?: {executeNow: boolean} | boolean): void | Promise<void>;
+static initLicense(license: string, options?: {executeNow: boolean} | boolean): Promise<void>;
 ```
 
 **Parameters**
@@ -46,7 +46,7 @@ static initLicense(license: string, options?: {executeNow: boolean} | boolean): 
 
 **Return Value**
 
-`void`
+A promise.
 
 * When `options` is undefined or false, this signature of `initLicense` passes the license key to the application for initialization at a later stage. It doesn't provide immediate feedback and is suitable for scenarios where immediate confirmation of license initialization is not required.
 

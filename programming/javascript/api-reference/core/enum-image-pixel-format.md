@@ -49,6 +49,8 @@ enum EnumImagePixelFormat {
    /** 0: black, 255: white.  foreground (bars) are black, background (spaces) are white. */
    IPF_BINARY_8 = 13,
    /**NV12 */
-   IPF_NV12 = 14
+   IPF_NV12 = 14,
+   /** Inverted binary format with 8 bits per pixel. */
+   IPF_BINARY_8_INVERTED = 15
 }
 ```

@@ -124,7 +124,7 @@ None.
 **Code snippet**
 
 ```javascript
-CaptureVisionRouter.onCaptureError = function(error) {
+router.onCaptureError = function(error) {
     console.error("Capture error occurred:", error.message);
     // You can also show an alert or update the UI
     alert("An error occurred during capture: " + error.message);
