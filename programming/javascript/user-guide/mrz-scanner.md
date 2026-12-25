@@ -265,7 +265,7 @@ npm i dynamsoft-label-recognizer-data@1.0.11 -E
 The resources are located at the path `node_modules/<pkg>`, without `@<version>`. You must copy "dynamsoft-xxx" packages elsewhere and add `@<version>`. The `<version>` can be obtained from `package.json` of each package. You can typically include the SDK like this:
 
 ```html
-<script src="path/to/dynamsoft-capture-vision-bundle/dist/dcv.bundle.js"></script>
+<script src="path/to/dynamsoft-capture-vision-bundle@2.4.2200/dist/dcv.bundle.js"></script>
 ```
 
 Another thing to do is to specify the `engineResourcePaths` so that the SDK can correctly locate the resources.
