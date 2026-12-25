@@ -204,6 +204,8 @@ The `Dynamsoft.CVR.CaptureVisionRouter.createInstance()` method creates a `Captu
 
 > If you'd like to understand the template file, refer to the [Overview of DCV parameters](https://www.dynamsoft.com/capture-vision/docs/core/parameters/file/index.html).
 
+[`const.js`](https://github.com/Dynamsoft/mrz-scanner-javascript/blob/33e6fe404cdf42a41a21b6f41ac678d7d423260e/js/const.js) declares the variables `cvRouter`, `cameraView`, and `cameraEnhancer`. It also gets the page element `cameraViewContainer`, in which the camera view appears. If you write your own page, declare the variables and get the element before you run the following code. The `cameraViewContainer` element must contain an element with the class `dce-video-container`.
+
 ```javascript
 cvRouter = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 await cvRouter.initSettings("./template.json");
