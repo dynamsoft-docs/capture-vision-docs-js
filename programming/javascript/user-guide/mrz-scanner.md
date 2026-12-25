@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Scan & Parse MRZ  - Dynamsoft Capture Vision JavaScript Edition
+title: Scan & Parse MRZ - Dynamsoft Capture Vision JavaScript Edition
 description: This page introduces how to use Dynamsoft Capture Vision JS edition to recognize the Machine-Readable Zone (MRZ) on a passport or ID card and convert the encoded strings into human-readable fields.
 keywords: JavaScript, scan mrz, read mrz, scan passport, read passport, scan id mrz, read id mrz
 needAutoGenerateSidebar: true
