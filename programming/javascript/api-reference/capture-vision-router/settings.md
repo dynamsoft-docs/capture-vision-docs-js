@@ -156,7 +156,7 @@ A promise that resolves with a JSON object, of type `SimplifiedCaptureVisionSett
 
 ```javascript
 let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
-settings = await router.getSimplifiedSettings("ReadSingleBarcode");
+let settings = await router.getSimplifiedSettings("ReadSingleBarcode");
 ```
 
 ## getTemplateNames

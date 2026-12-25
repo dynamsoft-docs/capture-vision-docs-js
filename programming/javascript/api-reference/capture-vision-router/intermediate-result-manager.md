@@ -40,7 +40,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const intermediateResultReceiver = new Dynamsoft.CVR.IntermediateResultReceiver();
 intermediateResultReceiver.onDecodedBarcodesReceived = (result, info) => {
     /* Do something with the result */
@@ -74,7 +74,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const intermediateResultReceiver = new Dynamsoft.CVR.IntermediateResultReceiver();
 intermediateResultReceiver.onDecodedBarcodesReceived = (result, info) => {
     /* Do something with the result */
@@ -110,7 +110,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const receiver1 = new Dynamsoft.CVR.IntermediateResultReceiver();
 const receiver2 = new Dynamsoft.CVR.IntermediateResultReceiver();
 const intermediateResultManager = router.getIntermediateResultManager();

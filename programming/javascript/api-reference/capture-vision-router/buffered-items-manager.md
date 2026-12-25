@@ -39,7 +39,7 @@ A promise that resolves with the maximum number of buffered items.
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const BufferedItemsManager = router.getBufferedItemsManager();
 const MaxBufferedItemsCount = await BufferedItemsManager.getMaxBufferedItems();
 console.log(MaxBufferedItemsCount);
@@ -66,7 +66,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const BufferedItemsManager = router.getBufferedItemsManager();
 //set MaxBufferedItems count to 5
 await BufferedItemsManager.setMaxBufferedItems(5);

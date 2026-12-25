@@ -54,9 +54,9 @@ None.
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 let view = await Dynamsoft.DCE.CameraView.createInstance();
-cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(view);
+let cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(view);
 router.setInput(cameraEnhancer);
 ```
 
@@ -231,7 +231,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const resultReceiver = new Dynamsoft.CVR.CapturedResultReceiver();
 resultReceiver.onCapturedResultReceived = (result) => {
     /* Do something with the result */
@@ -268,7 +268,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const resultReceiver = new Dynamsoft.CVR.CapturedResultReceiver();
 resultReceiver.onCapturedResultReceived = (result) => {
     /* Do something with the result */
@@ -307,7 +307,7 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 const receiver1 = new Dynamsoft.CVR.CapturedResultReceiver();
 const receiver2 = new Dynamsoft.CVR.CapturedResultReceiver();
 // ...
@@ -346,8 +346,8 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-filter = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let filter = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 router.addResultFilter(filter);
 ```
 
@@ -378,8 +378,8 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-filter = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let filter = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 router.addResultFilter(filter);
 // ...
 router.removeResultFilter(filter);
@@ -406,9 +406,9 @@ A promise that resolves when the operation has successfully completed. It does n
 **Code snippet**
 
 ```javascript
-filter1 = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
-filter2 = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let filter1 = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
+let filter2 = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 await router.addResultFilter(filter1);
 await router.addResultFilter(filter2);
 // ...
@@ -448,7 +448,7 @@ A promise that resolves when the capturing process has successfully started. It 
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 await router.startCapturing("ReadSingleBarcode");
 ```
 
@@ -473,7 +473,7 @@ None.
 **Code snippet**
 
 ```javascript
-router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 await router.startCapturing("ReadSingleBarcode");
 // ...
 router.stopCapturing();

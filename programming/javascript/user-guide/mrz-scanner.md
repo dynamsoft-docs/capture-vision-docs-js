@@ -207,7 +207,7 @@ The `Dynamsoft.CVR.CaptureVisionRouter.createInstance()` method creates a `Captu
 [`const.js`](https://github.com/Dynamsoft/mrz-scanner-javascript/blob/33e6fe404cdf42a41a21b6f41ac678d7d423260e/js/const.js) declares the variables `cvRouter`, `cameraView`, and `cameraEnhancer`. It also gets the page element `cameraViewContainer`, in which the camera view appears. If you write your own page, declare the variables and get the element before you run the following code. The `cameraViewContainer` element must contain an element with the class `dce-video-container`.
 
 ```javascript
-cvRouter = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+let cvRouter = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 await cvRouter.initSettings("./template.json");
 ```
 
@@ -218,8 +218,8 @@ await cvRouter.initSettings("./template.json");
 > In our case, the image source is a [CameraEnhancer](https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/user-guide/index.html) object, created using `Dynamsoft.DCE.CameraEnhancer.createInstance(cameraView)`.
 
 ```javascript
-cameraView = await Dynamsoft.DCE.CameraView.createInstance(cameraViewContainer);
-cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(cameraView);
+let cameraView = await Dynamsoft.DCE.CameraView.createInstance(cameraViewContainer);
+let cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(cameraView);
 cvRouter.setInput(cameraEnhancer);
 ```
 
